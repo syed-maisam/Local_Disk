@@ -1,0 +1,8 @@
+|COE328_LAB1
+f <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+x2 => inst5.IN0
+x2 => inst.IN1
+x3 => inst6.IN1
+x1 => inst.IN0
+
+
