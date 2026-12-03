@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      s29abbas
+HostName                       concerto.ee.ryerson.ca
+ProcessIdentifier              7390
+ProcessCreationTime_UTC        1795631566
+ProcessCreationTime_Readable   Wed Nov 25 13:32:46 2026 EST
+AppIdentifier                  /CMC/tools/cadence/IC06.18.270_lnx86/tools/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       Set lock by hiiLockFile
+FilePathUsedToEditLock         /home/student1/s29abbas/CDS.log.4
+TimeEditLocked                 Wed Nov 25 13:32:46 2026 EST

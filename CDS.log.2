@@ -1,0 +1,770 @@
+\# Program start time:     UTC 2026.09.30 16:46:09.209
+\# Local time: EDT (UTC-04:00) 2026.09.30 12:46:09.209
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 08/09/2022 19:25 (cpgsrv11) $
+\o Hierarchy:		/CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.27  (64-bit addresses)
+\# Command line:	/CMC/tools/cadence/IC06.18.270_lnx86/tools/dfII/bin/64bit/virtuoso
+\# Host name (type):	leeman.ee.ryerson.ca (x86_64)
+\# Operating system:	Linux 4.18.0-553.51.1.el8_10.x86_64 #1 SMP Wed Apr 30 04:00:07 EDT 2025
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:0 (1920x1080)
+\# Available geometry:			TL(0:25) BR(1919:1055)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x2600000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        639 MB
+\# Available memory:	     29,010 MB
+\# System memory:	     32,031 MB
+\# Maximum memory size:	     31,509 MB
+\# Max mem available:	     29,127 MB
+\# Initial memory used:	        117 MB
+\#        process size:	      1,692 MB
+\# Thread usage limits (effective/default):	maxthreads 62093/62093 maxload 8.00/8.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		s29abbas
+\o Working Directory:	leeman.ee.ryerson.ca:/home/student1/s29abbas/ELE727_Labs
+\# Process Id:		12061
+\o 
+\o COPYRIGHT (C) 1992-2022  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2022  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [12:46:09.082354] Configured Lic search path (21.01-s002): 7055@cmcr20.ee.ryerson.ca:6055@cmcr20.ee.ryerson.ca
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.09s.
+\# Memory report: using         227 MB, process size 1,886 MB at UTC 2026.09.30 16:46:12.410
+\o // 
+\o // 
+\o //          The TSMC 180NM T-018-CM-SP-007-K3_1_3A CM018G PDK:
+\o //          PROC   : 180NM MS General Purpose II 1P6M SALICIDE 1.8V/3.3V
+\o //          MIMCAP : 2.0fF_MIM
+\o //          METAL  : 1P6M_4X1N_8KTM
+\o // 
+\o // 
+\o END OF SKILL CUSTOMIZATION
+\o END OF Cadence BINDKEY CUSTOMIZATION
+\o END OF USER CUSTOMIZATION
+\o //
+\o //  Calibre Skill Interface * (v2024.3_37.19) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\e virserver.tcl error: VCO "aok" is only supported on AVX2 capable hardware running RHEL 8
+\e 
+\e 
+\o VCO "aok" is only supported on AVX2 capable hardware running RHEL 8
+\o 
+\o 
+\o END OF Calibre CUSTOMIZATION
+\o function mgc_get_calibre_version redefined
+\o function mgc_compare_calibre_versions redefined
+\e //  Calibre Error: Calibre SKILL code has been loaded, new code will not be loaded!
+\o .cdsinit/.oceanrc: Environment variable XPEDION is not set!
+\o .cdsinit/.oceanrc: Environment variable HPEESOF_DIR is not set!
+\w *WARNING* Cannot find /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/etc/tools/GoldenGate directory to load environment variables
+\w *WARNING* envSetVal: could not find tool[.partition] 'GoldenGate.envOpts'
+\w *WARNING* Cannot find /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/etc/tools/GoldenGate directory to load environment variables
+\w *WARNING* envSetVal: could not find tool[.partition] 'GoldenGate.envOpts'
+\p > 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\o Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 12061' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\a ddsOpenLibManager()
+\# [12:46:15.085067] Periodic Lic check successful
+\# [12:46:15.085081] Feature usage summary:
+\# [12:46:15.085082] 111
+\r t
+\# Available memory:         29,003 MB at UTC 2026.09.30 16:46:20.288
+\# Memory report: Maximum memory size now 29,261 MB at UTC 2026.09.30 16:46:20.288
+\# Thread usage report: 14 active threads, active load 1.40 at UTC 2026.09.30 16:46:20.288
+\o  
+\o Library Manager deleting cell "ELE727/Lab2_Fig2".
+\i ddDeleteLocal(ddGetObj("ELE727" "Lab2_Fig2" "" ""))
+\w *WARNING* Couldn't get an exclusive lock for "/home/student1/s29abbas/ELE727_Labs/ELE727/Lab2_Fig2/schematic/sch.oa"
+\w     cls: Unable to connect to clsbd on host "reg.ee.ryerson.ca".
+\w Check if clsbd is running on the host. If the host is not valid remove
+\w the ".cdslck" lock file. The connect timeout length can be set using
+\w the CLS_CLSBD_CONNECT_TIMEOUT environment variable.
+\w 
+\w *WARNING* Did not delete cell 'ELE727/Lab2_Fig2'.
+\i ddsServOpen("ELE727" "Lab2_Fig2" "" "edit" nil)
+\p > 
+\a hiiSetCurrentForm('deOpenForm)
+\r t
+\a hiFormDone(deOpenForm)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Current Window: window(2)
+\o INFO (DB-120011): Lock file /home/student1/s29abbas/ELE727_Labs/ELE727/Lab2_Fig2/schematic/sch.oa.cdslck: Unable to connect to OA Lock File Daemon(oaFSLockD) on host 'reg.ee.ryerson.ca'. Check if oaFSLockD is running on the host. If the host is invalid, remove the .cdslck lock file.
+\o The connect timeout length can be set as 'setenv CLS_CLSBD_CONNECT_TIMEOUT <an integer>' on the environment variable for using 'oaDMFileSys' file system.
+\# Displaying modal dbox "_schDBox", title "Question"
+\p > 
+\a hiDBoxOK(_schDBox)
+\r t
+\w *WARNING* (DB-270000): dbOpenCellViewByType: Open of ELE727/Lab2_Fig2/schematic failed - primary file for design does not exist on disk or is empty.
+\o  
+\o Library Manager new cellview request for cell "ELE727 Lab2_Fig2".
+\i deNew('(nil libName "ELE727" cellName "Lab2_Fig2"))
+\p > 
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a deNewForm->deCellName->value="Lab2_Fig2_"
+\r "Lab2_Fig2_"
+\a deNewForm->deCellName->value="Lab2_Fig2_NMOS"
+\r "Lab2_Fig2_NMOS"
+\a hiFormDone(deNewForm)
+\r t
+\# Current Window: window(3)
+\o Initializing from libInit.il for library tsmc18...
+\o    --  pcellCode2.cdn
+\o    --  mom.cdn
+\o    --  pcellCode1.cdn
+\o    --  pcellCode.cdn
+\o    --  tsmc18.cxt
+\o Loading Working place Display File '/home/student1/s29abbas/ELE727_Labs/display.drf'
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\# Memory report: using         343 MB, process size 2,005 MB at UTC 2026.09.30 16:47:49.049
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading msgHandler.cxt 
+\o Loading UltraSim.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\p > 
+\t tsmcCdfFormInitCB
+\p > 
+\t 
+\p > 
+\a hiiSetCurrentForm('tsmc_PDK_info_table)
+\r t
+\a hiFormClose(tsmc_PDK_info_table)
+\r t
+\o Loading schematic.cxt 
+\o Loading ddui.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading simui.cxt 
+\o Loading hsm.cxt 
+\o Loading layerProc.cxt 
+\a when(dwindow('oiAssistant1) hiMapWindow(dwindow('oiAssistant1)))
+\r t
+\a when(dwindow('treeAssistant1) hiMapWindow(dwindow('treeAssistant1)))
+\r t
+\a hiResizeWindow(swindow(2) list(65:238 965:928))
+\r t
+\a schHiCreateInst()
+\p > 
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a schCreateInstForm->libraryName->value="tsmc18"
+\r "tsmc18"
+\a schCreateInstForm->cellName->value="pmos2v"
+\o Loading cdf.cxt 
+\r "pmos2v"
+\a schCreateInstForm->l->value="1u M"
+\r "1u M"
+\a schCreateInstForm->w->value="6.4u M"
+\r "6.4u M"
+\a hiiToggleEnterForm(schCreateInstForm)
+\r t
+\a schSetEnv("upsideDown" t)
+\r t
+\a mouseAddPt(t)
+\i -0.5125:0.6875
+\r t
+\a mouseAddPt(t)
+\i -0.5:-0.375
+\r t
+\a schHiCreateInst()
+\r t
+\a schCreateInstForm->cellName->value="nmos2v"
+\r "nmos2v"
+\a schCreateInstForm->l->value="11u M"
+\r "11u M"
+\a schCreateInstForm->l->value="1u M"
+\r "1u M"
+\a schCreateInstForm->w->value="12.8u M"
+\r "12.8u M"
+\a hiiToggleEnterForm(schCreateInstForm)
+\r t
+\a mouseAddPt(t)
+\i 0.74375:0.65625
+\r t
+\a mouseAddPt(t)
+\i 0.71875:-0.35
+\r t
+\# Memory report: using         443 MB, process size 2,227 MB at UTC 2026.09.30 16:49:19.181
+\a schHiCreateInst()
+\r t
+\a schCreateInstForm->cellName->value="ipu"
+\w *WARNING* (SCH-1162): Cell "ipu" does not exist in library "tsmc18".
+\r "ipu"
+\a schCreateInstForm->libraryName->value="analogLib"
+\r "analogLib"
+\a schCreateInstForm->cellName->value="ipulse"
+\r "ipulse"
+\a schCreateInstForm->idc->value="32u"
+\r "32u"
+\a hiiToggleEnterForm(schCreateInstForm)
+\r t
+\a mouseAddPt(t)
+\i -0.2625:1.46875
+\r t
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i -0.3375:0.725
+\r t
+\a mouseAddPt(t)
+\i -0.31875:0.6875
+\r t
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i -0.325:0.6875
+\r t
+\a mouseAddPt(t)
+\i -0.40625:0.6875
+\r t
+\a mouseAddPt(t)
+\i -0.39375:0.6875
+\r t
+\a mouseAddPt(t)
+\i -0.4:0.4125
+\r t
+\a mouseAddPt(t)
+\i -0.4:-0.4125
+\r t
+\a mouseAddPt(t)
+\i -0.3875:-0.75625
+\r t
+\a mouseAddPt(t)
+\i 0.8875:-0.38125
+\r t
+\a mouseAddPt(t)
+\i 0.88125:-0.7
+\r t
+\a mouseAddPt(t)
+\i 0.85:0.65625
+\r t
+\a mouseAddPt(t)
+\i 0.85:0.3875
+\r t
+\a mouseAddPt(t)
+\i -0.30625:1.375
+\r t
+\a mouseAddPt(t)
+\i -0.3:1.23125
+\r t
+\a schHiCreateInst()
+\r t
+\a schCreateInstForm->cellName->value="res"
+\r "res"
+\a schCreateInstForm->r->value="21875 Ohms"
+\r "21875 Ohms"
+\a hiiToggleEnterForm(schCreateInstForm)
+\r t
+\a mouseAddPt(t)
+\i 1:1.33125
+\r t
+\a schHiCreateInst()
+\r t
+\a schCreateInstForm->cellName->value="vdd"
+\r "vdd"
+\a hiiToggleEnterForm(schCreateInstForm)
+\r t
+\a mouseAddPt(t)
+\i 0.45625:1.6
+\r t
+\a schHiCreateInst()
+\r t
+\a schCreateInstForm->cellName->value="gnd"
+\r "gnd"
+\a hiiToggleEnterForm(schCreateInstForm)
+\r t
+\a mouseAddPt(t)
+\i 0.35:-1.325
+\r t
+\a schHiCreateWire(0.0)
+\o Loading layers.cxt 
+\r t
+\a mouseAddPt(t)
+\i 0.41875:1.6
+\r t
+\a mouseAddPt(t)
+\i -0.26875:1.525
+\r t
+\a mouseAddPt(t)
+\i -0.28125:1.39375
+\r t
+\a mouseAddPt(t)
+\i 0.96875:1.325
+\r t
+\a hiZoomInAtMouse()
+\i 0.4375:1.5625
+\r t
+\a mouseAddPt(t)
+\i 0.43125:1.54375
+\r t
+\a hiZoomOutAtMouse()
+\i 0.5625:1.3125
+\r t
+\a mouseAddPt(t)
+\i -0.2375:1.01875
+\r t
+\a mouseAddPt(t)
+\i -0.25:0.575
+\r t
+\a mouseAddPt(t)
+\i -0.25625:-0.5375
+\r t
+\a mouseAddPt(t)
+\i -0.25625:0.24375
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.26875:-0.05
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 0.2625:-0.05
+\a hiZoomIn(window(3) list(-2.5:-2.0375 2.65:1.975))
+\r t
+\r t
+\r t
+\a mouseAddPt(t)
+\i 1.01875:0.94375
+\r t
+\a mouseAddPt(t)
+\i 1.0125:0.55
+\r t
+\a mouseAddPt(t)
+\i 1.00625:0.16875
+\r t
+\a mouseAddPt(t)
+\i 1.00625:-0.475
+\r t
+\a mouseAddPt(t)
+\i -0.25625:-0.84375
+\r t
+\a mouseAddPt(t)
+\i -0.2375:-1.2625
+\r t
+\a mouseAddPt(t)
+\i 0.34375:-1.26875
+\r t
+\a mouseAddPt(t)
+\i 0.33125:-1.3375
+\r t
+\a hiZoomInAtMouse()
+\i 0.9375:-1
+\r t
+\a mouseAddPt(t)
+\i 1:-0.875
+\r t
+\a mouseAddPt(t)
+\i 0.3875:-1.14375
+\r t
+\a mouseAddPt(t)
+\i 0.36875:-1.23125
+\r t
+\a hiZoomOutAtMouse()
+\i 0.5625:-0.875
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.59375:-0.70625
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 0.59375:-0.7125
+\a hiZoomIn(window(3) list(-2.16875:-2.24375 2.98125:1.76875))
+\r t
+\r t
+\r t
+\a schHiMousePopUp()
+\i 0.75:-0.125
+\r t
+\a hiPopupDown(schNonePopUp)
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.73125:-0.1125
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 0.73125:-0.1125
+\a hiZoomIn(window(3) list(-2.15625:-1.98125 2.99375:2.03125))
+\r t
+\r t
+\r t
+\a mouseAddPt(t)
+\i 0.74375:-0.6875
+\r t
+\a mouseAddPt(t)
+\i -0.25:-0.7
+\r t
+\a mouseAddPt(t)
+\i 0.74375:0.3875
+\r t
+\a schMouseApplyOrFinish()
+\i 0.75:0.375
+\r t
+\a hiZoomInAtMouse()
+\i -0.25:0.4375
+\r t
+\a schHiDelete()
+\r t
+\a mouseAddPt(t)
+\i -0.25625:-0.1125
+\r t
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i -0.36875:0.40625
+\r t
+\a mouseAddPt(t)
+\i -0.375:0.38125
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a mouseAddPt(t)
+\i -0.2625:0.55625
+\r t
+\a mouseAddPt(t)
+\i -0.2375:0.6375
+\r t
+\a mouseAddPt(t)
+\i -0.23125:0.18125
+\r t
+\a mouseAddPt(t)
+\i -0.2375:-0.49375
+\r t
+\a mouseAddPt(t)
+\i -0.2625:0.4
+\r t
+\a mouseAddPt(t)
+\i 0.75:0.3875
+\r t
+\a mouseAddPt(t)
+\i -0.23125:0.8125
+\r t
+\a mouseAddPt(t)
+\i 0.26875:0.825
+\r t
+\a mouseAddPt(t)
+\i 0.2375:0.3625
+\r t
+\a mouseAddPt(t)
+\i -0.2625:-0.15625
+\r t
+\a mouseAddPt(t)
+\i 0.2625:-0.18125
+\r t
+\a mouseAddPt(t)
+\i 0.25625:-0.6875
+\r t
+\a schHiCreatePin()
+\r t
+\a hiiSetCurrentForm('schCreatePinForm)
+\r t
+\a schCreatePinForm->terminalName->value="VN"
+\r "VN"
+\a hiiToggleEnterForm(schCreatePinForm)
+\r t
+\a mouseAddPt(t)
+\i -0.7125:0.88125
+\r t
+\a schHiCreatePin()
+\r t
+\a schCreatePinForm->terminalName->value="VX"
+\r "VX"
+\a hiiToggleEnterForm(schCreatePinForm)
+\r t
+\a mouseAddPt(t)
+\i -0.70625:-0.05
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a mouseAddPt(t)
+\i -0.68125:0.89375
+\r t
+\a mouseAddPt(t)
+\i -0.25625:0.86875
+\r t
+\a mouseAddPt(t)
+\i -0.70625:-0.05625
+\r t
+\a mouseAddPt(t)
+\i -0.25625:-0.1
+\r t
+\a schHiDelete()
+\r t
+\a mouseAddPt(t)
+\i -0.60625:-0.05
+\r t
+\a mouseAddPt(t)
+\i -0.55625:-0.05625
+\r t
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i -0.7625:-0.0875
+\r t
+\a mouseAddPt(t)
+\i -0.75625:-0.14375
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a mouseAddPt(t)
+\i -0.7375:-0.13125
+\r t
+\a mouseAddPt(t)
+\i -0.575:-0.11875
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.71875:0.175
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 0.71875:0.175
+\a hiZoomIn(window(3) list(-0.85625:-1.225 1.725:0.7875))
+\r t
+\r t
+\r t
+\a hiZoomOutAtMouse()
+\i 0.75:0.375
+\r t
+\a schCmdOption()
+\r t
+\a schCmdOption()
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.65625:-0.08125
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 0.65625:-0.08125
+\a hiZoomIn(window(3) list(-2.1125:-1.80625 3.05:2.21875))
+\r t
+\r t
+\r t
+\a schHiCreatePin()
+\r t
+\a schCreatePinForm->direction->value="output"
+\r "output"
+\a schCreatePinForm->terminalName->value="VOUT"
+\r "VOUT"
+\a hiiToggleEnterForm(schCreatePinForm)
+\r t
+\a mouseAddPt(t)
+\i 1.48125:0.7375
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a mouseAddPt(t)
+\i 1.5125:0.74375
+\r t
+\a mouseAddPt(t)
+\i 1.00625:0.725
+\r t
+\a schHiCreatePin()
+\r t
+\a schCreatePinForm->direction->value="input"
+\r "input"
+\a schCreatePinForm->terminalName->value="VY"
+\r "VY"
+\a hiiToggleEnterForm(schCreatePinForm)
+\r t
+\a schHiCreatePin()
+\r t
+\a schCreatePinForm->direction->value="output"
+\r "output"
+\a schCreatePinForm->terminalName->value="VY"
+\r "VY"
+\a hiiToggleEnterForm(schCreatePinForm)
+\r t
+\a mouseAddPt(t)
+\i 1.5375:-0.19375
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a mouseAddPt(t)
+\i 1.59375:-0.19375
+\r t
+\a mouseAddPt(t)
+\i 1.0125:-0.2
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "Lab2_Fig2_NMOS schematic"
+\o Warning: Pin "G" on instance "M1": floating input/output.
+\o Warning: Pin "G" on instance "M0": floating input/output.
+\o Warning: Pin "B" on instance "M3": floating input/output.
+\o Warning: Pin "B" on instance "M2": floating input/output.
+\o INFO (SCH-1172): There were 0 errors and 4 warnings found in "ELE727 Lab2_Fig2_NMOS schematic".
+\# Displaying modal dbox "_schCheckDBox", title "Schematic Check"
+\p > 
+\a hiDBoxOK(_schCheckDBox)
+\r t
+\# Current Window: window(3) Window cellview: ELE727:Lab2_Fig2_NMOS:schematic  Application: Schematics
+\o INFO (SCH-1181): "ELE727 Lab2_Fig2_NMOS schematic" saved.
+\r t
+\a schHiMousePopUp()
+\i -0.25:1.1875
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a hiFormDone(schObjPropForm)
+\r t
+\a schHiMove()
+\r t
+\a hiZoomInAtMouse()
+\i -0.3125:1.1875
+\r t
+\a schHiMousePopUp()
+\i -0.3125:1.1875
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiFormDone(schObjPropForm)
+\o INFO (SCH-1183): No changes were made. No objects updated.
+\r t
+\a schMouseApplyOrFinish()
+\i -0.25:1.1875
+\r t
+\a hiZoomOutAtMouse()
+\i -0.25:1.1875
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.55625:1.01875
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 0.55:1.01875
+\a hiZoomIn(window(3) list(-2.175:-1.83125 2.9875:2.19375))
+\r t
+\r t
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.1375:1.26875
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 0.1375:1.26875
+\a hiZoomIn(window(3) list(-2.1875:-1.95 2.975:2.075))
+\r t
+\r t
+\r t
+\a schCmdOption()
+\r t
+\a hiCloseWindow(swindow(2))
+\r t
+\r nil
+\i ddsServOpen("ELE727" "Lab2_Fig1" "" "edit" nil)
+\p > 
+\a hiiSetCurrentForm('deOpenForm)
+\r t
+\a _deCellChoiceCB()
+\r "schematic"
+\a hiFormDone(deOpenForm)
+\r t
+\# Current Window: window(4)
+\a when(dwindow('oiAssistant2) hiMapWindow(dwindow('oiAssistant2)))
+\r t
+\a when(dwindow('treeAssistant2) hiMapWindow(dwindow('treeAssistant2)))
+\r t
+\a hiResizeWindow(swindow(3) list(-4:21 1916:1027))
+\r t
+\a hiCloseWindow(swindow(3))
+\r t
+\i ddsServOpen("ELE727" "Lab2_Fig2_NMOS" "" "edit" nil)
+\p > 
+\a _deCellChoiceCB()
+\r "schematic"
+\a hiFormDone(deOpenForm)
+\r t
+\# Current Window: window(5)
+\a when(dwindow('oiAssistant3) hiMapWindow(dwindow('oiAssistant3)))
+\r t
+\a when(dwindow('treeAssistant3) hiMapWindow(dwindow('treeAssistant3)))
+\r t
+\a hiResizeWindow(swindow(4) list(-4:21 1916:1027))
+\r t
+\a hiCloseWindow(swindow(4))
+\r t
+\i ddsServOpen("ELE727" "Lab2_Fig3" "" "edit" nil)
+\p > 
+\a _deCellChoiceCB()
+\r "schematic"
+\a hiFormDone(deOpenForm)
+\r t
+\# Current Window: window(6)
+\a when(dwindow('oiAssistant4) hiMapWindow(dwindow('oiAssistant4)))
+\r t
+\a when(dwindow('treeAssistant4) hiMapWindow(dwindow('treeAssistant4)))
+\r t
+\a hiResizeWindow(swindow(5) list(-4:21 1916:1027))
+\r t
+\a hiCloseWindow(swindow(5))
+\r t

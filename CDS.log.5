@@ -1,0 +1,1248 @@
+\# Program start time:     UTC 2026.10.21 06:16:15.025
+\# Local time: EDT (UTC-04:00) 2026.10.21 02:16:15.025
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 08/09/2022 19:25 (cpgsrv11) $
+\o Hierarchy:		/CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.27  (64-bit addresses)
+\# Command line:	/CMC/tools/cadence/IC06.18.270_lnx86/tools/dfII/bin/64bit/virtuoso
+\# Host name (type):	cmp79.ee.ryerson.ca (x86_64)
+\# Operating system:	Linux 4.18.0-553.51.1.el8_10.x86_64 #1 SMP Wed Apr 30 04:00:07 EDT 2025
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:1 (1366x768)
+\# Available geometry:			TL(0:25) BR(1365:743)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x2000000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        610 MB
+\# Available memory:	     31,334 MB
+\# System memory:	     32,053 MB
+\# Maximum memory size:	     31,560 MB
+\# Max mem available:	     31,452 MB
+\# Initial memory used:	        117 MB
+\#        process size:	      1,692 MB
+\# Thread usage limits (effective/default):	maxthreads 62181/62181 maxload 8.00/8.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		s29abbas
+\o Working Directory:	cmp79.ee.ryerson.ca:/home/student1/s29abbas/ELE727_Labs
+\# Process Id:		169061
+\o 
+\o COPYRIGHT (C) 1992-2022  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2022  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [02:16:15.082298] Configured Lic search path (21.01-s002): 7055@cmcr20.ee.ryerson.ca:6055@cmcr20.ee.ryerson.ca
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.13s.
+\# Memory report: using         227 MB, process size 1,886 MB at UTC 2026.10.21 06:16:21.807
+\o // 
+\o // 
+\o //          The TSMC 180NM T-018-CM-SP-007-K3_1_3A CM018G PDK:
+\o //          PROC   : 180NM MS General Purpose II 1P6M SALICIDE 1.8V/3.3V
+\o //          MIMCAP : 2.0fF_MIM
+\o //          METAL  : 1P6M_4X1N_8KTM
+\o // 
+\o // 
+\o END OF SKILL CUSTOMIZATION
+\o END OF Cadence BINDKEY CUSTOMIZATION
+\o END OF USER CUSTOMIZATION
+\o //
+\o //  Calibre Skill Interface * (v2024.3_37.19) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\o END OF Calibre CUSTOMIZATION
+\o function mgc_get_calibre_version redefined
+\o function mgc_compare_calibre_versions redefined
+\e //  Calibre Error: Calibre SKILL code has been loaded, new code will not be loaded!
+\o .cdsinit/.oceanrc: Environment variable XPEDION is not set!
+\o .cdsinit/.oceanrc: Environment variable HPEESOF_DIR is not set!
+\w *WARNING* Cannot find /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/etc/tools/GoldenGate directory to load environment variables
+\w *WARNING* envSetVal: could not find tool[.partition] 'GoldenGate.envOpts'
+\w *WARNING* Cannot find /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/etc/tools/GoldenGate directory to load environment variables
+\w *WARNING* envSetVal: could not find tool[.partition] 'GoldenGate.envOpts'
+\p > 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\o Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 169061' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\# Available memory:         31,255 MB at UTC 2026.10.21 06:16:25.492
+\# Memory report: Maximum memory size now 31,506 MB at UTC 2026.10.21 06:16:25.492
+\# Thread usage report: 14 active threads, active load 1.40 at UTC 2026.10.21 06:16:25.492
+\a ddsOpenLibManager()
+\# [02:17:11.234873] Periodic Lic check successful
+\# [02:17:11.234882] Feature usage summary:
+\# [02:17:11.234883] 111
+\r t
+\i ddsServOpen("ELE727" "Lab3_Fig2" "" "edit" nil)
+\p > 
+\a hiiSetCurrentForm('deOpenForm)
+\r t
+\a hiFormDone(deOpenForm)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Current Window: window(2)
+\o INFO (DB-120011): Lock file /home/student1/s29abbas/ELE727_Labs/ELE727/Lab3_Fig2/schematic/sch.oa.cdslck: Unable to connect to OA Lock File Daemon(oaFSLockD) on host 'cmp08.ee.ryerson.ca'. Check if oaFSLockD is running on the host. If the host is invalid, remove the .cdslck lock file.
+\o The connect timeout length can be set as 'setenv CLS_CLSBD_CONNECT_TIMEOUT <an integer>' on the environment variable for using 'oaDMFileSys' file system.
+\# Displaying modal dbox "_schDBox", title "Question"
+\p > 
+\a hiDBoxOK(_schDBox)
+\r t
+\o Initializing from libInit.il for library tsmc18...
+\o    --  pcellCode2.cdn
+\o    --  mom.cdn
+\o    --  pcellCode1.cdn
+\o    --  pcellCode.cdn
+\o    --  tsmc18.cxt
+\o Loading Working place Display File '/home/student1/s29abbas/ELE727_Labs/display.drf'
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\# Memory report: using         358 MB, process size 2,020 MB at UTC 2026.10.21 06:18:26.288
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading msgHandler.cxt 
+\o Loading UltraSim.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\p > 
+\t tsmcCdfFormInitCB
+\p > 
+\t 
+\p > 
+\i ddsServOpen("ELE727" "Lab3_Fig2" "" "edit" nil)
+\i ddsServOpen("ELE727" "Lab3_Fig2" "" "edit" nil)
+\i ddsServOpen("ELE727" "Lab3_Fig2" "" "edit" nil)
+\i ddsServOpen("ELE727" "Lab3_Fig1" "" "edit" nil)
+\p > 
+\# Displaying modal dbox "deDBox", title "Open File"
+\p > 
+\w *WARNING* hiDisplayAppDBox: modal dbox 'deDBox' is already displayed!
+\w *WARNING* hiDisplayAppDBox: modal dbox 'deDBox' is already displayed!
+\a hiDBoxOK(deDBox)
+\r t
+\a hiFormDone(deOpenForm)
+\r t
+\# Current Window: window(3)
+\# Displaying modal dbox "_schDBox", title "Information"
+\p > 
+\a hiDBoxOK(_schDBox)
+\r t
+\# Current Window: window(2)
+\a _hiSetCurrentWinNum(2)
+\r t
+\a hiiSetCurrentForm('tsmc_PDK_info_table)
+\r t
+\a hiFormClose(tsmc_PDK_info_table)
+\r t
+\o Loading schematic.cxt 
+\o Loading ddui.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading simui.cxt 
+\o Loading hsm.cxt 
+\o Loading layerProc.cxt 
+\a when(dwindow('oiAssistant1) hiMapWindow(dwindow('oiAssistant1)))
+\r t
+\a when(dwindow('treeAssistant1) hiMapWindow(dwindow('treeAssistant1)))
+\r t
+\a _deUpdateMenu('schematicTools 2)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\o Loading viva.cxt 
+\# Current Window: window(4)
+\o Loading cdf.cxt 
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\p > 
+\a _asii_spectre0_analysis_form->tran_stop->value="1m"
+\r "1m"
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre0_analysis_form->dc_saveOppoint->value= t
+\r t
+\a hiFormDone(_asii_spectre0_analysis_form)
+\r t
+\r t
+\a sevChangeOutsOnSchematic('sevSession1 'plot)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1:0.625
+\i -1:0.625
+\r t
+\a schSingleSelectPt()
+\i -0.9375:1
+\i -0.9375:1
+\r t
+\a schSingleSelectPt()
+\i 1.125:0.875
+\i 1.125:0.875
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\# Memory report: using         471 MB, process size 2,304 MB at UTC 2026.10.21 06:20:09.527
+\a sevNetlistAndRun('sevSession1)
+\o Delete psf data in /home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf.
+\o generate netlist...
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\o Begin Incremental Netlisting Oct 21 02:20:13 2026
+\o Loading json.cxt 
+\o End netlisting Oct 21 02:20:14 2026
+\o Loading monte.cxt 
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:    8
+\o 
+\o 	Elapsed time:          1.0s (8.00/s)
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o Loading paraplot.cxt 
+\r t
+\# Current Window: window(5)
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(6)
+\a rdbLoadResults("sevSession1" "/home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf")
+\r t
+\# Current Window: window(7)
+\a hiCloseWindow(swindow(4))
+\# Current Window: window(5)
+\r t
+\a _hiSetCurrentWinNum(5)
+\r t
+\a _hiSetCurrentWinNum(5)
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevAnnotateResults('sevSession1 'dcOpPoints)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a hiDynamicPanGrabbing()
+\i -0.65625:-0.1125
+\p > modify_plot
+\a addPoint(hiGetCommandPoint())
+\i -0.6625:-0.1125
+\a hiZoomIn(window(2) list(-3.05:-1.28125 2.4625:2.78125))
+\r t
+\r t
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o Delete psf data in /home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Oct 21 02:20:31 2026
+\o End netlisting Oct 21 02:20:31 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(8)
+\a rdbLoadResults("sevSession1" "/home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf")
+\r t
+\# Current Window: window(9)
+\a hiCloseWindow(swindow(5))
+\# Current Window: window(5)
+\r t
+\a _hiSetCurrentWinNum(5)
+\r t
+\a _hiSetCurrentWinNum(5)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a hiDynamicPanGrabbing()
+\i 1.45625:2.1
+\p > modify_plot
+\a addPoint(hiGetCommandPoint())
+\i 1.45625:2.09375
+\a hiZoomIn(window(2) list(-3.11875:-1.21875 2.39375:2.84375))
+\r t
+\r t
+\r t
+\a hiDynamicPanGrabbing()
+\i 1.1625:1.725
+\p > modify_plot
+\a addPoint(hiGetCommandPoint())
+\i 1.1625:1.71875
+\a hiZoomIn(window(2) list(-2.60625:-1.20625 2.90625:2.85625))
+\r t
+\r t
+\r t
+\a hiDynamicPanGrabbing()
+\i 1.91875:1.8125
+\p > modify_plot
+\a addPoint(hiGetCommandPoint())
+\i 1.91875:1.8125
+\a hiZoomIn(window(2) list(-2.61875:-0.85625 2.89375:3.20625))
+\r t
+\r t
+\r t
+\a schSingleSelectPt()
+\i -2.1875:0
+\i -2.1875:0
+\r t
+\a schSingleSelectPt()
+\i -2.1875:0.125
+\i -2.1875:0.125
+\r t
+\a astiCancelSelect(hiGetCurrentWindow())
+\r unbound
+\a schSingleSelectPt()
+\i -1.75:0
+\r nil
+\a schSingleSelectPt()
+\i -1.625:0.0625
+\r t
+\a schSingleSelectPt()
+\i -2.25:0.0625
+\r t
+\a schSingleSelectPt()
+\i 0.125:0.875
+\r t
+\a schSingleSelectPt()
+\i 0.125:0.875
+\r t
+\a schHiDefaultAction()
+\i 0.125:0.875
+\i 0.125:0.875
+\p > 
+\a hiiSetCurrentForm('schDescendForm)
+\r t
+\a schDescendForm->schDescendRadioField2->value="new tab"
+\r "new tab"
+\a hiFormDone(schDescendForm)
+\# Current Window: window(10)
+\r t
+\r t
+\a hiRaiseWindow(10 t)
+\r t
+\a hiDynamicPanGrabbing()
+\i 1.675:1.19375
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 1.675:1.2
+\a hiZoomIn(window(10) list(-2.025:-1.93125 5.25:3.18125))
+\r t
+\r t
+\r t
+\a hiZoomInAtMouse()
+\i 1.75:0.5625
+\r t
+\a schSingleSelectPt()
+\i 0.625:0.375
+\r t
+\a schHiDefaultAction()
+\i 0.625:0.375
+\i 0.625:0.375
+\p > 
+\a hiFormCancel(schDescendForm)
+\r t
+\r t
+\a hiZoomOutAtMouse()
+\i 1.625:1.125
+\r t
+\a hiDynamicPanGrabbing()
+\i 1.76875:0.83125
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 1.76875:0.8375
+\a hiZoomIn(window(10) list(-1.69375:-2.2875 5.60625:2.85))
+\r t
+\r t
+\r t
+\a schSingleSelectPt()
+\i 1.6875:0.6875
+\r nil
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o Delete psf data in /home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Oct 21 02:22:23 2026
+\o End netlisting Oct 21 02:22:23 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(11)
+\a rdbLoadResults("sevSession1" "/home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf")
+\r t
+\# Current Window: window(12)
+\# Memory report: using         587 MB, process size 2,939 MB at UTC 2026.10.21 06:22:26.504
+\a hiCloseWindow(swindow(6))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _hiSetCurrentWinNum(10)
+\r t
+\a _hiSetCurrentWinNum(10)
+\r t
+\a hiDynamicPanGrabbing()
+\i 1.5125:0.3125
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 1.50625:0.3125
+\a hiZoomIn(window(10) list(-1.8125:-2.38125 5.4875:2.75625))
+\r t
+\r t
+\r t
+\a schSingleSelectPt()
+\i 0.625:0.3125
+\r t
+\a schSingleSelectPt()
+\i 0.625:0.3125
+\r t
+\a schSingleSelectPt()
+\i 0.625:0.3125
+\r t
+\a schSingleSelectPt()
+\i 0.625:0.3125
+\r t
+\a hiDynamicPanGrabbing()
+\i 1.50625:0.49375
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i 1.5125:0.49375
+\a hiZoomIn(window(10) list(-1.64375:-2.3 5.65625:2.8375))
+\r t
+\r t
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevPrintResults('sevSession1 'dcOpPoints)
+\# Current Window: window(13)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 0.5625:0.3125
+\i 0.5625:0.3125
+\o Loading vqp.cxt 
+\r t
+\a hiResizeWindow(window(13) list(0:28 594:616))
+\r t
+\a hiSetCurrentWindow(window(13))
+\# Current Window: window(13)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a hiDynamicPanGrabbing()
+\i 3.48125:-0.8125
+\p > Select instances for the OP output...
+\a addPoint(hiGetCommandPoint())
+\i 3.48125:-0.80625
+\a hiZoomIn(window(10) list(-2.9:-1.94375 4.4:3.19375))
+\r t
+\r t
+\r t
+\a hiResizeWindow(window(13) list(0:27 594:615))
+\r t
+\a hiZoomOutAtMouse()
+\i 2.8125:-0.3125
+\r t
+\a hiZoomInAtMouse()
+\i 2.375:-0.1875
+\r t
+\a hiDynamicPanGrabbing()
+\i 2.40625:-0.2375
+\p > Select instances for the OP output...
+\a addPoint(hiGetCommandPoint())
+\i 2.4125:-0.23125
+\a hiZoomIn(window(10) list(-2.5375:-1.725 4.775:3.4125))
+\r t
+\r t
+\r t
+\a hiResizeWindow(window(13) list(26:41 620:629))
+\r t
+\a hiResizeWindow(window(13) list(26:41 342:629))
+\r t
+\a hiResizeWindow(window(13) list(83:46 399:634))
+\r t
+\a hiZoomInAtMouse()
+\i 2.0625:0.1875
+\r t
+\a hiDynamicPanGrabbing()
+\i 2.03125:0.24375
+\p > Select instances for the OP output...
+\a addPoint(hiGetCommandPoint())
+\i 2.03125:0.24375
+\a hiZoomIn(window(10) list(-0.23125:-1.56875 3.425:1))
+\r t
+\r t
+\r t
+\a hiZoomOutAtMouse()
+\i 2.0625:0.25
+\r t
+\a hiSetCurrentWindow(window(13))
+\# Current Window: window(13)
+\r t
+\a awviPrintWindowForm0->body->value= '( "rout                935.005         " )
+\r ("rout                935.005         ")
+\a awviPrintWindowForm0->body->value= '( "gm                   47.2781p       " )
+\r ("gm                   47.2781p       ")
+\a awviPrintWindowForm0->body->value= '( "vdsat               687.129m        " )
+\r ("vdsat               687.129m        ")
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a hiDynamicPanGrabbing()
+\i 0.88125:0.375
+\p > Select instances for the OP output...
+\a addPoint(hiGetCommandPoint())
+\i 0.88125:0.375
+\a hiZoomIn(window(10) list(-2.19375:-2.19375 5.11875:2.94375))
+\r t
+\r t
+\r t
+\a schSingleSelectPt()
+\i 0.875:1.0625
+\i 0.875:1.0625
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiResizeWindow(window(13) list(83:47 399:635))
+\r t
+\a hiCloseWindow(window(13))
+\r t
+\a hiDynamicPanGrabbing()
+\i -1.31875:0.93125
+\p > Select instances for the OP output...
+\a addPoint(hiGetCommandPoint())
+\i -1.2875:1.05625
+\a hiZoomIn(window(10) list(-2.19375:-2.19375 5.11875:2.94375))
+\r t
+\r t
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevPrintResults('sevSession1 'dcOpPoints)
+\# Current Window: window(14)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 0.8125:1.125
+\i 0.8125:1.125
+\i 0.8125:1.125
+\r t
+\a hiResizeWindow(window(14) list(0:28 594:616))
+\r t
+\a hiResizeWindow(window(14) list(0:28 268:616))
+\r t
+\a hiResizeWindow(window(14) list(190:24 458:612))
+\r t
+\a hiSetCurrentWindow(window(14))
+\# Current Window: window(14)
+\r t
+\a awviPrintWindowForm1->body->value= '( "gm                    1.5348n       " )
+\r ("gm                    1.5348n       ")
+\a awviPrintWindowForm1->body->value= '( "rout                196.223G        " )
+\r ("rout                196.223G        ")
+\a awviPrintWindowForm1->body->value= '( "vdsat               -42.1096m       " )
+\r ("vdsat               -42.1096m       ")
+\a hiCloseWindow(window(14))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _hiSetCurrentWinNum(10)
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevPrintResults('sevSession1 'dcOpPoints)
+\# Current Window: window(15)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 0.8125:1.125
+\i 0.8125:1.125
+\r t
+\a hiResizeWindow(window(15) list(0:28 594:616))
+\r t
+\a hiSetCurrentWindow(window(15))
+\# Current Window: window(15)
+\r t
+\a hiCloseWindow(window(15))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _hiSetCurrentWinNum(10)
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevPrintResults('sevSession1 'dcOpPoints)
+\# Current Window: window(16)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 0.8125:1.125
+\i 0.8125:1.125
+\r t
+\a hiResizeWindow(window(16) list(0:28 594:616))
+\r t
+\a hiSetCurrentWindow(window(16))
+\# Current Window: window(16)
+\r t
+\a hiCloseWindow(window(16))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _hiSetCurrentWinNum(10)
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevPrintResults('sevSession1 'dcOpPoints)
+\# Current Window: window(17)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 3.375:1.0625
+\i 3.375:1.0625
+\o *Warning* object selected is not a valid selection object
+\r t
+\a schSingleSelectPt()
+\i 3.3125:1.125
+\i 3.3125:1.125
+\i 3.3125:1.125
+\r t
+\a hiResizeWindow(window(17) list(0:28 594:616))
+\r t
+\a hiSetCurrentWindow(window(17))
+\# Current Window: window(17)
+\r t
+\a awviPrintWindowForm4->body->value= '( "self_gain           301.164         " )
+\r ("self_gain           301.164         ")
+\a hiCloseWindow(window(17))
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _hiSetCurrentWinNum(10)
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\p > Select instances for the OP output...
+\a _asii_spectre0_analysis_form->dc_hysteresis->value= t
+\r t
+\a _asii_spectre0_analysis_form->dc_hysteresis->value= nil
+\r nil
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="tran"
+\r "tran"
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a hiFormCancel(_asii_spectre0_analysis_form)
+\r t
+\r nil
+\a sevOpenCalculator()
+\# Current Window: window(18)
+\r t
+\a awvPlotSimpleExpression("VDC(\"/net3\")" ?plotStyle "Append" ?graphType "" ?graphModifier "Magnitude")
+\r t
+\a calSetBuffer("1.4")
+\r t
+\a _vivaStartSelectSignalMode("VDC")
+\r (("" ""))
+\a awvPlotSimpleExpression("1.4" ?plotStyle "Append" ?graphType "" ?graphModifier "Magnitude")
+\r t
+\a calSetBuffer("1.4")
+\r t
+\a hiCloseWindow(window(18))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _adeStartSelectSignalMode("false" "vdc")
+\r (("" ""))
+\a _hiSetCurrentWinNum(2)
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a sevOpenCalculator()
+\# Current Window: window(19)
+\r t
+\a hiCloseWindow(window(19))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _hiSetCurrentWinNum(2)
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4)
+\r t
+\a hiCloseWindow(swindow(3))
+\# Displaying modal dbox "sevblockingDialogBox", title "Save State Query"
+\p > 
+\a hiDBoxCancel(sevblockingDialogBox)
+\r t
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: Schematics
+\r t
+\a _hiSetCurrentWinNum(2)
+\r t
+\a hiRaiseWindow(10 t)
+\# Current Window: window(10) Window cellview: ELE727:Lab3_Fig1:schematic  Top cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a hiDynamicPanGrabbing()
+\i -0.525:1.5125
+\p > 
+\a addPoint(hiGetCommandPoint())
+\i -0.53125:1.5125
+\a hiZoomIn(window(10) list(-1.98125:-2.06875 5.33125:3.375))
+\r t
+\r t
+\r t
+\a _deUpdateMenu('schematicTools 10)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\r t
+\a _deUpdateMenu('schematicTools 10)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\r t
+\a hiRaiseWindow(2 t)
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: Schematics
+\r t
+\a _deUpdateMenu('schematicTools 2)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\# Current Window: window(20)
+\r t
+\a hiResizeWindow(swindow(7) list(62:131 754:606))
+\r t
+\a hiResizeWindow(swindow(7) list(60:130 752:605))
+\r t
+\a _axlSevEditTestAnalysis('sevSession2)
+\p > 
+\a _asii_spectre1_analysis_form->tran_stop->value="1m"
+\r "1m"
+\a _asii_spectre1_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre1_analysis_form->dc_saveOppoint->value= t
+\r t
+\a _asii_spectre1_analysis_form->dc_hysteresis->value= t
+\r t
+\a _asii_spectre1_analysis_form->dc_hysteresis->value= nil
+\r nil
+\a _asii_spectre1_analysis_form->dc_sweep->Component\ Parameter->value =  t
+\r t
+\a _asii_spectre1_analysis_form->dc_sweep->Component\ Parameter->value =  nil
+\r nil
+\a hiFormDone(_asii_spectre1_analysis_form)
+\r t
+\r t
+\a sevChangeOutsOnSchematic('sevSession2 'plot)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1.1875:0.875
+\i 1.1875:0.875
+\r t
+\a hiSetCurrentWindow(window(20))
+\# Current Window: window(20)
+\r t
+\a sevTableSelectRows(sevAnaForm2->anaListBox 1)
+\r t
+\a (sevEditSelectedAnas 'sevSession2)
+\p > modify_plot
+\a _asii_spectre1_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre1_analysis_form->dc_sweep->Component\ Parameter->value =  t
+\r t
+\a asiSelectAnalysisCompParam('dc 'dev 'deviceParam) asiiAnalysisFieldCB( asiGetSession( 'spectre1 ) )
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -2.1875:0.0625
+\i -2.1875:0.0625
+\p > Select component...
+\a listBox->value = '( "dc          vdc        \"DC voltage\"")
+\r ("dc          vdc        \"DC voltage\"")
+\a listBox->value = '( "dc          vdc        \"DC voltage\"")
+\r ("dc          vdc        \"DC voltage\"")
+\a hiListBoxDone(listBox)
+\r t
+\r t
+\a hiSetCurrentWindow(window(20))
+\# Current Window: window(20)
+\r t
+\a sevTableSelectRows(sevAnaForm2->anaListBox nil)
+\r t
+\a _axlSevEditTestAnalysis('sevSession2)
+\r t
+\a _asii_spectre1_analysis_form->dc_start->value="-200m"
+\r "-200m"
+\a _asii_spectre1_analysis_form->dc_stop->value="200m"
+\r "200m"
+\a hiFormDone(_asii_spectre1_analysis_form)
+\r t
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o Delete psf data in /home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Oct 21 02:53:01 2026
+\o End netlisting Oct 21 02:53:02 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\# Current Window: window(21)
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(22)
+\a rdbLoadResults("sevSession2" "/home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf")
+\r t
+\# Current Window: window(23)
+\a hiSetCurrentWindow(window(22))
+\# Current Window: window(22)
+\r t
+\a _vvSendSelectedToCalculator(_vivaGetSessionName())
+\r t
+\a vvDisplayCalculator(list())
+\# Current Window: window(24)
+\r t
+\a awvPlotSimpleExpression("1.4" ?plotStyle "Append" ?graphType "" ?graphModifier "Magnitude")
+\r t
+\# Current Window: window(22)
+\a calSetBuffer("1.4")
+\r t
+\a hiCloseWindow(window(24))
+\r t
+\a _vvSendSelectedToCalculator(_vivaGetSessionName())
+\r t
+\a vvDisplayCalculator(list())
+\# Current Window: window(25)
+\r t
+\a _vivaStartSelectSignalMode("VDC")
+\r (("" ""))
+\a hiSetCurrentWindow(window(22))
+\# Current Window: window(22)
+\r t
+\a hiSetCurrentWindow(window(25))
+\# Current Window: window(25)
+\r t
+\a hiCloseWindow(window(25))
+\# Current Window: window(23)
+\r t
+\a _adeStartSelectSignalMode("false" "vdc")
+\r (("" ""))
+\a _hiSetCurrentWinNum(23)
+\r t
+\a hiSetCurrentWindow(window(22))
+\# Current Window: window(22)
+\r t
+\a _vvSendSelectedToCalculator(_vivaGetSessionName())
+\r t
+\a vvDisplayCalculator(list())
+\# Current Window: window(26)
+\r t
+\a awvPlotSimpleExpression("1.4" ?plotStyle "Append" ?graphType "" ?graphModifier "Magnitude")
+\r t
+\# Current Window: window(22)
+\a calSetBuffer("1.4")
+\r t
+\a hiSetCurrentWindow(window(26))
+\# Current Window: window(26)
+\r t
+\a awvPlotSimpleExpression("1.4" ?plotStyle "Append" ?graphType "" ?graphModifier "Magnitude")
+\r t
+\# Current Window: window(22)
+\a calSetBuffer("1.4")
+\r t
+\a hiSetCurrentWindow(window(26))
+\# Current Window: window(26)
+\r t
+\a awvPlotSimpleExpression("1.4" ?plotStyle "Append" ?graphType "" ?graphModifier "Magnitude")
+\r t
+\# Current Window: window(22)
+\a calSetBuffer("1.4")
+\r t
+\a hiSetCurrentWindow(window(26))
+\# Current Window: window(26)
+\r t
+\a _vivaStartSelectSignalMode("VDC")
+\r (("" ""))
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -2.1875:0.125
+\i -2.1875:0.125
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(26))
+\# Current Window: window(26)
+\r t
+\a calSetBuffer("1.4")
+\r t
+\a hiCloseWindow(window(26))
+\# Current Window: window(23)
+\r t
+\a _adeStartSelectSignalMode("false" "vdc")
+\r (("" ""))
+\a _hiSetCurrentWinNum(23)
+\r t
+\a hiSetCurrentWindow(window(22))
+\# Current Window: window(22)
+\r t
+\a hiCloseWindow(swindow(8))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1.4375:2.25
+\r nil
+\a hiSetCurrentWindow(window(20))
+\# Current Window: window(20)
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o Delete psf data in /home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Oct 21 02:56:52 2026
+\o End netlisting Oct 21 02:56:52 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(27)
+\a rdbLoadResults("sevSession2" "/home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf")
+\r t
+\# Current Window: window(28)
+\a hiSetCurrentWindow(window(27))
+\# Current Window: window(27)
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu27 27)
+\r t
+\a _vvSendSelectedToCalculator(_vivaGetSessionName())
+\r t
+\a vvDisplayCalculator(list())
+\# Current Window: window(29)
+\r t
+\a _vivaStartSelectSignalMode("VDC")
+\r (("" ""))
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -2.1875:0.0625
+\i -2.1875:0.0625
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(29))
+\# Current Window: window(29)
+\r t
+\a awvPlotSimpleExpression("1.4" ?plotStyle "Append" ?graphType "" ?graphModifier "Magnitude")
+\r t
+\# Current Window: window(27)
+\a calSetBuffer("1.4")
+\r t
+\a hiSetCurrentWindow(window(29))
+\# Current Window: window(29)
+\r t
+\a _vivaStartSelectSignalMode("VS")
+\r (("" ""))
+\a _vivaStartSelectSignalMode("IDC")
+\r (("" ""))
+\a _vivaStartSelectSignalMode("VDC")
+\r (("" ""))
+\a _vivaStartSelectSignalMode("VF")
+\r (("" ""))
+\a _vivaStartSelectSignalMode("IF")
+\r (("" ""))
+\a hiCloseWindow(window(29))
+\# Current Window: window(28)
+\r t
+\a _adeStartSelectSignalMode("false" "if")
+\r (("" ""))
+\a _hiSetCurrentWinNum(28)
+\r t
+\a hiSetCurrentWindow(window(27))
+\# Current Window: window(27)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Lab3_Fig2:schematic  Application: analogArtist-Schematic
+\r t
+\a _deUpdateWindowMenu('schWindowMenu2 2)
+\r t
+\a _deUpdateWindowMenu('schWindowMenu2 2)
+\r t
+\a _deUpdateMenu('schematicTools 2)
+\r t
+\a hiSetCurrentWindow(window(20))
+\# Current Window: window(20)
+\r t
+\a sevOpenCalculator()
+\# Current Window: window(30)
+\r t
+\a _vivaStartSelectSignalMode("VDC")
+\r (("" ""))
+\a hiCloseWindow(window(30))
+\# Current Window: window(28)
+\r t
+\a _adeStartSelectSignalMode("false" "vdc")
+\r (("" ""))
+\a _hiSetCurrentWinNum(28)
+\r t
+\a hiSetCurrentWindow(window(20))
+\# Current Window: window(20)
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o Delete psf data in /home/student1/s29abbas/simulation/Lab3_Fig2/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Oct 21 02:58:38 2026
+\o End netlisting Oct 21 02:58:38 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a hiSetCurrentWindow(window(27))
+\# Current Window: window(27)
+\r t
+\a _vvSendSelectedToCalculator(_vivaGetSessionName())
+\r t
+\a vvDisplayCalculator(list())
+\# Current Window: window(31)
+\r t
+\a _vivaStartSelectSignalMode("VDC")
+\r (("" ""))
+\o Signal SIGTERM received on Wednesday 21 October 2026 at 03:00:01 AM (EDT)
+\o The signal was sent by process id 1 which corresponds to the command: /usr/lib/systemd/systemd --switched-root --system --deserialize 18
+\o <<< C Stack Trace (begin) >>>
+\o libvirtuos_sh.so:voSigExitHandler.part.8+132()
+\o libpthread.so.0:__restore_rt+0()
+\o libc.so.6:__poll+81()
+\o libglib-2.0.so.0:+12033969()
+\o libglib-2.0.so.0:g_main_context_iteration+48()
+\o libcdsQt5Core.so.5:_ZN20QEventDispatcherGlib13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+95()
+\o virtuoso:hiiFillCIWInPortCB+1661()
+\o libil_sh.so:iliBGetc+68()
+\o libil_sh.so:ilGetCharPort+111()
+\o libil_sh.so:_Z12ilFillBufferPcPmiPv+265()
+\o libil_sh.so:_Z7ilyylexP9ILYYSTYPEP9ILYYLTYPEPv+23906()
+\o libil_sh.so:_Z9ilyyparsePvP18iltLocalParserData+2549()
+\o libil_sh.so:ilParserReent+49()
+\o libil_sh.so:ilReadport+537()
+\o libil_sh.so:iliTopLevel+336()
+\o virtuoso:hiMainLoop+1119()
+\o virtuoso:_ZN3rde15startHiMainLoopEv+6299()
+\o virtuoso:Tcl_MainEx+1459()
+\o virtuoso:_ZN17TclCommandAdaptor8mainLoopEiPPcPKcRKSt6vectorI9ctuStringSaIS5_EEPFvvE+529()
+\o virtuoso:_Z11finaleEntryiPPcPKcbP16finaleAppHarness+5813()
+\o virtuoso:_Z12rdeStartMainiPPc+43()
+\o virtuoso:main+879()
+\o libc.so.6:__libc_start_main+229()
+\o virtuoso:_start+41()
+\o <<< C Stack Trace (end) >>>
+\o <<< Stack Trace >>>
+\o 	_insideilparser = t
+\o <<< SKILL Stack Trace (end) >>>
+\o 
+\o Running command: /usr/bin/top -b -n 1 -c
+\o top - 03:00:07 up 23:58,  0 users,  load average: 0.14, 0.08, 0.03
+\o 
+\o Running command: /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/bin/cdsPstack 169061
+\o 
+\o Memory usage on exit: 721 MB, process size: 3078 MB
+\w Qt Warning: The X11 connection broke (error 1). Did the X11 server die?
+\e IO Error 11 (Resource temporarily unavailable) on Display ":1" at UTC 2026.10.21 07:00:07.848
+\e Aborting due to fatal X IO error.
+\w *WARNING* Process was terminated with SIGABRT signal
+\o Local time (crash) Wednesday 21 October 2026, 03:00:07 AM
+\o Connection to the X server severed on Wednesday 21 October 2026 at 03:00:07 AM (EDT)
+\o <<< C Stack Trace (begin) >>>
+\o libvirtuos_sh.so:voSigExitX11Handler+76()
+\o virtuoso:gliXIOErrorHandler+809()
+\o virtuoso:_hiEmulateXIOError+27()
+\o virtuoso:_ZL14hiqtMsgHandler9QtMsgTypeRK18QMessageLogContextRK7QString+1399()
+\o libcdsQt5Core.so.5:libhedElaborator_sh.so/PLT+40091907()
+\o libcdsQt5Core.so.5:_ZNK14QMessageLogger7warningEPKcz+153()
+\o libcdsQt5XcbQpa.so.5:_ZN14QXcbConnection16processXcbEventsEv+1507()
+\o libcdsQt5Core.so.5:_ZN7QObject5eventEP6QEvent+193()
+\o libcdsQt5Widgets.so.5:_ZN19QApplicationPrivate13notify_helperEP7QObjectP6QEvent+156()
+\o libcdsQt5Widgets.so.5:_ZN12QApplication6notifyEP7QObjectP6QEvent+554()
+\o libcdsQt5Core.so.5:_ZN16QCoreApplication15notifyInternal2EP7QObjectP6QEvent+264()
+\o libcdsQt5Core.so.5:_ZN23QCoreApplicationPrivate16sendPostedEventsEP7QObjectiP11QThreadData+733()
+\o libcdsQt5Core.so.5:libhedElaborator_sh.so/PLT+42498055()
+\o libglib-2.0.so.0:g_main_context_dispatch+349()
+\o libglib-2.0.so.0:+12034115()
+\o libglib-2.0.so.0:g_main_context_iteration+48()
+\o libcdsQt5Core.so.5:_ZN20QEventDispatcherGlib13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+95()
+\o virtuoso:hiiFillCIWInPortCB+1661()
+\o libil_sh.so:iliBGetc+68()
+\o libil_sh.so:ilGetCharPort+111()
+\o libil_sh.so:_Z12ilFillBufferPcPmiPv+265()
+\o libil_sh.so:_Z7ilyylexP9ILYYSTYPEP9ILYYLTYPEPv+23906()
+\o libil_sh.so:_Z9ilyyparsePvP18iltLocalParserData+2549()
+\o libil_sh.so:ilParserReent+49()
+\o libil_sh.so:ilReadport+537()
+\o libil_sh.so:iliTopLevel+336()
+\o virtuoso:hiMainLoop+1119()
+\o virtuoso:_ZN3rde15startHiMainLoopEv+6299()
+\o virtuoso:Tcl_MainEx+1459()
+\o virtuoso:_ZN17TclCommandAdaptor8mainLoopEiPPcPKcRKSt6vectorI9ctuStringSaIS5_EEPFvvE+529()
+\o virtuoso:_Z11finaleEntryiPPcPKcbP16finaleAppHarness+5813()
+\o virtuoso:_Z12rdeStartMainiPPc+43()
+\o virtuoso:main+879()
+\o libc.so.6:__libc_start_main+229()
+\o virtuoso:_start+41()
+\o <<< C Stack Trace (end) >>>
+\o <<< Stack Trace >>>
+\o 	_insideilparser = t
+\o <<< SKILL Stack Trace (end) >>>
+\o 
+\o Running command: /usr/bin/top -b -n 1 -c
+\o top - 03:00:08 up 23:58,  0 users,  load average: 0.21, 0.10, 0.04
+\o 
+\o Running command: /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/bin/cdsPstack 169061
+\o 
+\o Memory usage on exit: 727 MB, process size: 3084 MB
+\o 
+\o Virtuoso exited unexpectedly on receiving error signal (6).
+\o INFO (ADE-1020): Current ADE state has been saved for future recovery purpose at :
+\o /home/student1/s29abbas/simulation/.ADE_Panic_State/ADE_Panic_State_info
+\o 
+\o If ADE is opened from Virtuoso using the same cellview, a dialog box appears to recover the previous ADE state.

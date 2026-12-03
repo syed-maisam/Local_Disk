@@ -1,0 +1,2756 @@
+\# Program start time:     UTC 2026.11.23 02:44:30.088
+\# Local time: EST (UTC-05:00) 2026.11.22 21:44:30.088
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 08/09/2022 19:25 (cpgsrv11) $
+\o Hierarchy:		/CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.27  (64-bit addresses)
+\# Command line:	/CMC/tools/cadence/IC06.18.270_lnx86/tools/dfII/bin/64bit/virtuoso
+\# Host name (type):	cmp86.ee.ryerson.ca (x86_64)
+\# Operating system:	Linux 4.18.0-553.51.1.el8_10.x86_64 #1 SMP Wed Apr 30 04:00:07 EDT 2025
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:1 (1366x768)
+\# Available geometry:			TL(0:25) BR(1365:743)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x2000000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        623 MB
+\# Available memory:	     31,410 MB
+\# System memory:	     32,053 MB
+\# Maximum memory size:	     31,547 MB
+\# Max mem available:	     31,527 MB
+\# Initial memory used:	        117 MB
+\#        process size:	      1,691 MB
+\# Thread usage limits (effective/default):	maxthreads 62181/62181 maxload 8.00/8.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		s29abbas
+\o Working Directory:	cmp86.ee.ryerson.ca:/home/student1/s29abbas/ELE727_Labs
+\# Process Id:		136813
+\o 
+\o COPYRIGHT (C) 1992-2022  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2022  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [21:44:30.082290] Configured Lic search path (21.01-s002): 7055@cmcr20.ee.ryerson.ca:6055@cmcr20.ee.ryerson.ca
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.10s.
+\# Memory report: using         227 MB, process size 1,886 MB at UTC 2026.11.23 02:44:36.609
+\o // 
+\o // 
+\o //          The TSMC 180NM T-018-CM-SP-007-K3_1_3A CM018G PDK:
+\o //          PROC   : 180NM MS General Purpose II 1P6M SALICIDE 1.8V/3.3V
+\o //          MIMCAP : 2.0fF_MIM
+\o //          METAL  : 1P6M_4X1N_8KTM
+\o // 
+\o // 
+\o END OF SKILL CUSTOMIZATION
+\o END OF Cadence BINDKEY CUSTOMIZATION
+\o END OF USER CUSTOMIZATION
+\o //
+\o //  Calibre Skill Interface * (v2024.3_37.19) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\o END OF Calibre CUSTOMIZATION
+\o function mgc_get_calibre_version redefined
+\o function mgc_compare_calibre_versions redefined
+\e //  Calibre Error: Calibre SKILL code has been loaded, new code will not be loaded!
+\o .cdsinit/.oceanrc: Environment variable XPEDION is not set!
+\o .cdsinit/.oceanrc: Environment variable HPEESOF_DIR is not set!
+\w *WARNING* Cannot find /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/etc/tools/GoldenGate directory to load environment variables
+\w *WARNING* envSetVal: could not find tool[.partition] 'GoldenGate.envOpts'
+\w *WARNING* Cannot find /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/etc/tools/GoldenGate directory to load environment variables
+\w *WARNING* envSetVal: could not find tool[.partition] 'GoldenGate.envOpts'
+\p > 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\o Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 136813' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\# Available memory:         31,330 MB at UTC 2026.11.23 02:44:40.490
+\# Memory report: Maximum memory size now 31,547 MB at UTC 2026.11.23 02:44:40.490
+\# Thread usage report: 14 active threads, active load 1.40 at UTC 2026.11.23 02:44:40.490
+\a ddsOpenLibManager()
+\# [21:53:20.449360] Periodic Lic check successful
+\# [21:53:20.449368] Feature usage summary:
+\# [21:53:20.449368] 111
+\r t
+\i ddsServOpen("ELE727" "Project_Fig5" "schematic" "edit" nil)
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Current Window: window(2)
+\# Displaying modal dbox "_schDBox", title "Question"
+\p > 
+\a hiDBoxOK(_schDBox)
+\r t
+\o Initializing from libInit.il for library tsmc18...
+\o    --  pcellCode2.cdn
+\o    --  mom.cdn
+\o    --  pcellCode1.cdn
+\o    --  pcellCode.cdn
+\o    --  tsmc18.cxt
+\o Loading Working place Display File '/home/student1/s29abbas/ELE727_Labs/display.drf'
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\# Memory report: using         352 MB, process size 2,014 MB at UTC 2026.11.23 02:53:33.227
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading le.cxt 
+\o Loading drdEdit.cxt 
+\o Loading rte.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading msgHandler.cxt 
+\o Loading UltraSim.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\p > 
+\t tsmcCdfFormInitCB
+\p > 
+\t 
+\p > 
+\a hiiSetCurrentForm('tsmc_PDK_info_table)
+\r t
+\a hiFormClose(tsmc_PDK_info_table)
+\r t
+\o Loading schematic.cxt 
+\o Loading ddui.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading simui.cxt 
+\o Loading hsm.cxt 
+\o Loading layerProc.cxt 
+\a when(dwindow('oiAssistant1) hiMapWindow(dwindow('oiAssistant1)))
+\r t
+\a when(dwindow('treeAssistant1) hiMapWindow(dwindow('treeAssistant1)))
+\r t
+\a schSingleSelectPt()
+\i -0.6875:-1.5
+\r nil
+\a _deUpdateMenu('schematicTools 2)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\o Loading viva.cxt 
+\# Current Window: window(3)
+\o Loading cdf.cxt 
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p > 
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\p > 
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="ac"
+\r "ac"
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre0_analysis_form->dc_sweep->Component\ Parameter->value =  t
+\r t
+\a asiSelectAnalysisCompParam('dc 'dev 'deviceParam) asiiAnalysisFieldCB( asiGetSession( 'spectre0 ) )
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -0.3125:0.4375
+\i -0.3125:0.4375
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\r t
+\a asiSelectAnalysisCompParam('dc 'dev 'deviceParam) asiiAnalysisFieldCB( asiGetSession( 'spectre0 ) )
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1.875:0.5
+\i 1.875:0.5
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\r t
+\a asiSelectAnalysisCompParam('dc 'dev 'deviceParam) asiiAnalysisFieldCB( asiGetSession( 'spectre0 ) )
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -2.125:-0.0625
+\i -2.125:-0.0625
+\i -2.125:-0.0625
+\p > Select component...
+\a listBox->value = '( "dc          vdc        \"DC voltage\"")
+\r ("dc          vdc        \"DC voltage\"")
+\a listBox->value = '( "dc          vdc        \"DC voltage\"")
+\r ("dc          vdc        \"DC voltage\"")
+\a hiListBoxDone(listBox)
+\r t
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\r t
+\a _asii_spectre0_analysis_form->dc_start->value="1"
+\r "1"
+\a _asii_spectre0_analysis_form->dc_stop->value="100"
+\r "100"
+\a hiFormDone(_asii_spectre0_analysis_form)
+\r t
+\r t
+\a sevChangeOutsOnSchematic('sevSession1 'plot)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1.8125:0.4375
+\i 1.8125:0.4375
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig5/spectre/schematic/psf.
+\o generate netlist...
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\o Begin Incremental Netlisting Nov 22 21:56:09 2026
+\o Loading json.cxt 
+\o End netlisting Nov 22 21:56:10 2026
+\# Memory report: using         464 MB, process size 2,247 MB at UTC 2026.11.23 02:56:10.261
+\o Loading monte.cxt 
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:    6
+\o 
+\o 	Elapsed time:          1.0s (6.00/s)
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o Loading paraplot.cxt 
+\r t
+\# Current Window: window(4)
+\o INFO (ADE-3069): Errors encountered during simulation. For more information, see the log files
+\o         accessible from the Simulation -> Output Log menu.
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1.25:1.0625
+\r nil
+\a hiCloseWindow(swindow(2))
+\# Displaying modal dbox "sevblockingDialogBox", title "Save State Query"
+\p > modify_plot
+\a hiDBoxCancel(sevblockingDialogBox)
+\r t
+\r t
+\a _deUpdateMenu('schematicTools 2)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\# Current Window: window(5)
+\r t
+\a _axlSevEditTestAnalysis('sevSession2)
+\p > 
+\a _asii_spectre1_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre1_analysis_form->dc_sweep->Component\ Parameter->value =  t
+\r t
+\a asiSelectAnalysisCompParam('dc 'dev 'deviceParam) asiiAnalysisFieldCB( asiGetSession( 'spectre1 ) )
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1.1875:0.75
+\i -1.1875:0.75
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(5))
+\# Current Window: window(5)
+\r t
+\a _axlSevEditTestAnalysis('sevSession2)
+\r t
+\a _asii_spectre1_analysis_form->asiiAnalysisRadioField->value="ac"
+\r "ac"
+\a _asii_spectre1_analysis_form->ac_sweep->value="Component Parameter"
+\r "Component Parameter"
+\a asiSelectAnalysisCompParam('ac 'dev 'deviceParam) asiiAnalysisFieldCB( asiGetSession( 'spectre1 ) )
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1.1875:0.4375
+\i -1.1875:0.4375
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(5))
+\# Current Window: window(5)
+\r t
+\a _axlSevEditTestAnalysis('sevSession2)
+\r t
+\a hiFormCancel(_asii_spectre1_analysis_form)
+\r t
+\r nil
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -0.375:1.5625
+\r nil
+\a schHiDefaultAction()
+\i -0.375:0.375
+\i -0.375:0.375
+\i -0.375:0.375
+\o *Warning* object selected is not a valid selection object
+\p > Select component...
+\a schMouseApplyOrFinish()
+\i -0.375:0.375
+\p > Select component...
+\a hiiSetCurrentForm('schDescendForm)
+\r t
+\a schDescendForm->schDescendRadioField2->value="new tab"
+\r "new tab"
+\a hiFormDone(schDescendForm)
+\# Current Window: window(6)
+\r t
+\r nil
+\r t
+\a hiRaiseWindow(6 t)
+\r t
+\a hiZoomInAtMouse()
+\i -0.5625:-1.0625
+\r t
+\a hiZoomInAtMouse()
+\i -0.5625:-1.0625
+\r t
+\a hiZoomOutAtMouse()
+\i -0.4375:-0.9375
+\r t
+\a schHiDefaultAction()
+\i -1.0625:-1
+\i -1.0625:-1
+\i -1.0625:-1
+\o *Warning* object selected is not a valid selection object
+\r t
+\a schSingleSelectPt()
+\i -1.875:-0.5
+\r nil
+\a hiRaiseWindow(2 t)
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a geScroll(nil "e" nil)
+\r t
+\a geScroll(nil "w" nil)
+\r t
+\a hiSetCurrentWindow(window(5))
+\# Current Window: window(5)
+\r t
+\a _axlSevEditTestAnalysis('sevSession2)
+\p > Select component...
+\a _asii_spectre1_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre1_analysis_form->dc_saveOppoint->value= t
+\r t
+\a hiFormDone(_asii_spectre1_analysis_form)
+\r t
+\r t
+\a sevTableSelectRows(sevAnaForm2->anaListBox 0)
+\r t
+\a (sevEditSelectedAnas 'sevSession2)
+\p > 
+\a _asii_spectre1_analysis_form->asiiAnalysisRadioField->value="ac"
+\r "ac"
+\a _asii_spectre1_analysis_form->ac_start->value="1m"
+\r "1m"
+\a _asii_spectre1_analysis_form->ac_stop->value="1G"
+\r "1G"
+\a hiFormDone(_asii_spectre1_analysis_form)
+\r t
+\r t
+\a sevTableSelectRows(sevAnaForm2->anaListBox 1)
+\r t
+\a (sevEditSelectedAnas 'sevSession2)
+\p > 
+\a _asii_spectre1_analysis_form->ac_sweep->value="Component Parameter"
+\r "Component Parameter"
+\a _asii_spectre1_analysis_form->ac_sweep->value="Frequency"
+\r "Frequency"
+\a _asii_spectre1_analysis_form->ac_sweep->value="Component Parameter"
+\r "Component Parameter"
+\a _asii_spectre1_analysis_form->ac_sweep->value="Frequency"
+\r "Frequency"
+\a hiFormDone(_asii_spectre1_analysis_form)
+\r t
+\r t
+\a sevChangeOutsOnSchematic('sevSession2 'plot)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1.625:0.5
+\i 1.625:0.5
+\r t
+\a hiSetCurrentWindow(window(5))
+\# Current Window: window(5)
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig5/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 22 22:15:52 2026
+\o End netlisting Nov 22 22:15:52 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\# Current Window: window(7)
+\o INFO (ADE-3069): Errors encountered during simulation. For more information, see the log files
+\o         accessible from the Simulation -> Output Log menu.
+\a hiSetCurrentWindow(window(5))
+\# Current Window: window(5)
+\r t
+\a sevTableSelectRows(sevAnaForm2->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevAnaForm2->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm2->anaListBox 1 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig5/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 22 22:16:03 2026
+\o End netlisting Nov 22 22:16:03 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3069): Errors encountered during simulation. For more information, see the log files
+\o         accessible from the Simulation -> Output Log menu.
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -0.625:1.375
+\r nil
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a hiRaiseWindow(6 t)
+\# Current Window: window(6) Window cellview: ELE727:Project_opAmp:schematic  Top cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a hiZoomOutAtMouse()
+\i 0:-0.3125
+\r t
+\a hiZoomOutAtMouse()
+\i 0:-0.375
+\r t
+\a hiZoomOutAtMouse()
+\i -0.0625:-0.3125
+\r t
+\a hiZoomOutAtMouse()
+\i 0:-0.3125
+\r t
+\a hiZoomInAtMouse()
+\i -0.0625:-0.3125
+\r t
+\a hiZoomInAtMouse()
+\i -0.0625:-0.3125
+\r t
+\a hiZoomInAtMouse()
+\i -0.0625:-0.3125
+\r t
+\a hiZoomInAtMouse()
+\i -0.0625:-0.3125
+\r t
+\a hiZoomOutAtMouse()
+\i -0.0625:-0.4375
+\r t
+\a hiZoomOutAtMouse()
+\i -0.0625:-0.4375
+\r t
+\a hiZoomInAtMouse()
+\i -0.0625:-0.4375
+\r t
+\a hiCloseWindow(swindow(3))
+\# Displaying modal dbox "sevblockingDialogBox", title "Save State Query"
+\p > modify_plot
+\a hiDBoxCancel(sevblockingDialogBox)
+\r t
+\r t
+\a hiRaiseWindow(2 t)
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: Schematics
+\r t
+\a schSingleSelectPt()
+\i -0.8125:1.5625
+\r nil
+\a hiRaiseWindow(6 t)
+\# Current Window: window(6) Window cellview: ELE727:Project_opAmp:schematic  Top cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a hiRaiseWindow(2 t)
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: Schematics
+\r t
+\a _deUpdateMenu('schematicTools 2)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\# Current Window: window(8)
+\r t
+\a hiCloseWindow(swindow(4))
+\# Displaying modal dbox "sevblockingDialogBox", title "Save State Query"
+\p > 
+\a hiDBoxCancel(sevblockingDialogBox t)
+\r t
+\r nil
+\a sevCopyCellViewVariables('sevSession3 ?copyCV t)
+\o WARNING (ADE-1010): There are no variables in the cellview.
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -0.5:1.625
+\r nil
+\a hiSetCurrentWindow(window(8))
+\# Current Window: window(8)
+\r t
+\a hiSetCurrentWindow(window(2))
+\# Current Window: window(2) Window cellview: ELE727:Project_Fig5:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1:1.3125
+\r nil
+\a schSingleSelectPt()
+\i 1:1.3125
+\r nil
+\a hiCloseWindow(swindow(1))
+\e *Error* rexMatchp: argument #2 should be either a string or a symbol (type template = "tS") - nil
+\w *WARNING* (DEBASE-102079): A SKILL error occurred in function artMenuTrigger
+\# Current Window: window(8)
+\r t
+\a _hiSetCurrentWinNum(8)
+\r t
+\i ddsServOpen("ELE727" "Project_Fig4_CCIA_sim" "" "edit" nil)
+\p > 
+\a hiiSetCurrentForm('deOpenForm)
+\r t
+\a hiFormDone(deOpenForm)
+\r t
+\# Current Window: window(9)
+\a when(dwindow('oiAssistant2) hiMapWindow(dwindow('oiAssistant2)))
+\r t
+\a when(dwindow('treeAssistant2) hiMapWindow(dwindow('treeAssistant2)))
+\r t
+\a _deUpdateMenu('schematicTools 9)
+\r t
+\a deInstallApp(getCurrentWindow() "analogArtist-Schematic")
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\p > 
+\a _asii_spectre3_analysis_form->asiiAnalysisRadioField->value="noise"
+\r "noise"
+\a _asii_spectre3_analysis_form->noise_start->value="5.5"
+\r "5.5"
+\a _asii_spectre3_analysis_form->noise_stop->value="55k"
+\r "55k"
+\a asiSelectAnalysisInst('noise 'oprobe        "Select output probe instance ...") asiiAnalysisFieldCB( asiGetSession( 'spectre3 ) )
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 4.125:0.4375
+\i 4.125:0.4375
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\r t
+\a _asii_spectre3_analysis_form->noise_outType->value="voltage"
+\o *Info*    Since voltage was selected as the output measurement
+\o           technique for the noise analysis, spectre will NOT subtract
+\o           any load resistance contribution from the Noise Figure
+\o           calculation. If this is undesireable, please select probe
+\o           as the output measurement technique and select a port.
+\r "voltage"
+\a asiSelectAnalysisNet('noise 'p ) asiiAnalysisFieldCB( asiGetSession( 'spectre3 ) )
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 4.1875:0.4375
+\i 4.1875:0.4375
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\r t
+\a _asii_spectre3_analysis_form->noise_inType->value="voltage"
+\o *Info*    For the noise analysis, spectre will only calculate the
+\o           Noise Figure if a port is selected as the input source on
+\o           the schematic.
+\r "voltage"
+\a asiSelectAnalysisSource('noise 'inVsrc                  "Select input voltage source ...") asiiAnalysisFieldCB( asiGetSession( 'spectre3 ) )
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1.6875:0.3125
+\i -1.6875:0.3125
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\r t
+\a asiSelectAnalysisSource('noise 'inVsrc                  "Select input voltage source ...") asiiAnalysisFieldCB( asiGetSession( 'spectre3 ) )
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1.875:0.1875
+\i -1.875:0.1875
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiZoomInAtMouse()
+\i -1.5625:0.75
+\r t
+\a hiZoomInAtMouse()
+\i -1.5625:0.75
+\r t
+\a hiZoomInAtMouse()
+\i -1.5625:0.75
+\r t
+\a hiZoomOutAtMouse()
+\i -1.5625:0.75
+\r t
+\a hiZoomOutAtMouse()
+\i -1.5625:0.75
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a schSingleSelectPt()
+\i -1.3125:0.3125
+\i -1.3125:0.3125
+\o *Warning* object selected is not a valid selection object
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\r t
+\a asiSelectAnalysisSource('noise 'inVsrc                  "Select input voltage source ...") asiiAnalysisFieldCB( asiGetSession( 'spectre3 ) )
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1.875:0.1875
+\i -1.875:0.1875
+\o *Warning* object selected is not a valid selection object
+\r t
+\a schSingleSelectPt()
+\i -1.875:-0.25
+\i -1.875:-0.25
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\r t
+\a hiFormDone(_asii_spectre3_analysis_form)
+\r t
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Initializing the control file using cp:
+\o     cp /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/dfII/etc/si/control.spectre /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/netlist/control
+\o Copying Spectre source file 'spectre.inp'
+\o Copying Spectre command file 'spectre.sim'
+\o Begin Incremental Netlisting Nov 22 23:04:33 2026
+\o End netlisting Nov 22 23:04:34 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   23
+\o 
+\o 	Elapsed time:          1.0s (23.00/s)
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\# Current Window: window(11)
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _noiseSummaryPrintMenuCB('((noise "noise-noise") (pnoise "pnoise-pnoise") (pnoiseOut1 "pnoise-pnoise") (pnoise_src "pnoise-sources.pnoise") (pnoise_sb "pnoise-sidebands.pnoise") (pnoise\(unmodulated\) "mod1-pnoise") (pnoise_pmjitter) (pnoiseOut1_pmjitter) (pnoiseOut1_sample_pm0) (pnoise_sample_pm0 "pnoiseMpm0-sample.pnoise") (pnoise_sample_pm1 "pnoiseMpm1-sample.pnoise") (pnoiseOut1_sample_pm1) (pnoise_td "pnoise-timedomain.pnoise") (qpnoise "qpnoise-qpnoise") (qpnoiseOut1 "qpnoise-qpnoise") (qpnoise_src "qpnoise-sources.qpnoise") (hbnoiseOut1 "hbnoise-pnoise_hbnoise") (hbnoise_mtOut1 "hbnoise-qpnoise_hbnoise") (hbnoise "hbnoise-pnoise_hbnoise") (hbnoise_src "hbnoise-sources.pnoise_hbnoise") (hbnoise_mt "hbnoise-qpnoise_hbnoise") (hbnoise_mt_am "hbnoise-am.qpnoise_hbnoise") (hbnoise_mt_pm "hbnoise-pm.qpnoise_hbnoise") (hbnoise_mt_lsb "hbnoise-lsb.qpnoise_hbnoise") (hbnoise_mt_src "hbnoise-sources.qpnoise_hbnoise") (hbnoise_pmjitter) (hbnoiseOut1_pmjitter) (hbnoise_td "hbnoise-timedomain.pnoise_hbnoise") (hbnoiseOut1_sample_hm0) (hbnoise_sample_hm0 "hbnoiseMpm0-sample.pnoise_hbnoise") (sp_noise "sp.noise.sp") (pnoise_am "pnoise-am.pnoise") (pnoise_pm "pnoise-pm.pnoise") (pnoise_lsb "pnoise-lsb.pnoise") (hbnoise_am "hbnoise-am.pnoise_hbnoise") (hbnoise_pm "hbnoise-pm.pnoise_hbnoise") (hbnoise_lsb "hbnoise-lsb.pnoise_hbnoise") (pnoiseOut1_am "pnoiseOut1-am.pnoise") (pnoiseOut1_pm "pnoiseOut1-pm.pnoise") (pnoiseOut1_lsb "pnoiseOut1-lsb.pnoise") (hbnoiseOut1_am "hbnoiseOut1-am.pnoise_hbnoise") (hbnoiseOut1_pm "hbnoiseOut1-pm.pnoise_hbnoise") (hbnoiseOut1_lsb "hbnoiseOut1-lsb.pnoise_hbnoise")) 'sevSession4)
+\# Current Window: window(12)
+\p > 
+\a _uniNoiseSummaryForm->mode->value="integrated noise"
+\r "integrated noise"
+\a _uniNoiseSummaryForm->from->value="5.5"
+\r "5.5"
+\a _uniNoiseSummaryForm->to->value="55K"
+\r "55K"
+\a asiiAllTypesCB()
+\r ("resistor" "bsim4")
+\a hiFormDone(_uniNoiseSummaryForm)
+\r t
+\r t
+\a hiResizeWindow(window(12) list(0:28 594:616))
+\r t
+\a awviPrintWindowForm0->body->value= '( "" )
+\r ("")
+\a awviPrintWindowForm0->body->value= '( "/I10/M2    id       1.36627e-07           23.06     " )
+\r ("/I10/M2    id       1.36627e-07           23.06     ")
+\a awviPrintWindowForm0->body->value= '( "/I10/M5    id       2.96314e-07           50.01     " )
+\r ("/I10/M5    id       2.96314e-07           50.01     ")
+\a awviPrintWindowForm0->body->value= '( "Total Input Referred Noise = 0.000392101" )
+\r ("Total Input Referred Noise = 0.000392101")
+\a awviPrintWindowForm0->body->value= '( "The above noise summary info is for noise data" )
+\r ("The above noise summary info is for noise data")
+\a awviPrintWindowForm0->body->value= '( "/I10/M7    id       5.88071e-08           9.92      " )
+\r ("/I10/M7    id       5.88071e-08           9.92      ")
+\a awviPrintWindowForm0->body->value= '( "" )
+\r ("")
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a hiZoomOutAtMouse()
+\i 0.875:-0.125
+\r t
+\a hiZoomOutAtMouse()
+\i 0.875:-0.125
+\r t
+\a hiSetCurrentWindow(window(12))
+\# Current Window: window(12)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a hiZoomInAtMouse()
+\i 1.6875:-0.5
+\r t
+\a hiSetCurrentWindow(window(12))
+\# Current Window: window(12)
+\r t
+\a awviPrintWindowForm0->body->value= '( "Integrated Noise Summary (in V^2) Sorted By Noise Contributors" )
+\r ("Integrated Noise Summary (in V^2) Sorted By Noise Contributors")
+\a awviPrintWindowForm0->body->value= '( "" )
+\r ("")
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 0.3125:-1.625
+\r nil
+\a geScroll(nil "e" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a hiSetCurrentWindow(window(12))
+\# [23:05:56.320041] Periodic Lic check successful
+\# [23:05:56.320064] Feature usage summary:
+\# [23:05:56.320065] 111
+\# [23:05:56.320065] Virtuoso_Schematic_Editor_XL
+\# [23:05:56.320066] Virtuoso_ADE_Explorer
+\# Current Window: window(12)
+\r t
+\a hiResizeWindow(swindow(5) list(418:25 1318:715))
+\r t
+\a hiResizeWindow(swindow(5) list(455:25 1355:715))
+\r t
+\a hiResizeWindow(window(12) list(0:-60 594:528))
+\r t
+\a awviPrintWindowForm0->body->value= '( "Total Summarized Noise = 5.92541e-07" )
+\r ("Total Summarized Noise = 5.92541e-07")
+\a awviPrintWindowForm0->body->value= '( "Total Input Referred Noise = 0.000392101" )
+\r ("Total Input Referred Noise = 0.000392101")
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a hiZoomInAtMouse()
+\i 2.375:2.25
+\r t
+\a hiZoomInAtMouse()
+\i 2.375:2.25
+\r t
+\a hiZoomInAtMouse()
+\i 2.375:2.25
+\r t
+\a hiZoomOutAtMouse()
+\i 2.375:2.25
+\r t
+\a schHiCreateWire(0.0)
+\o Loading layers.cxt 
+\p > 
+\a mouseAddPt(t)
+\i 2.24375:2.5
+\r t
+\a mouseAddPt(t)
+\i 2.1875:2.5
+\r t
+\a mouseAddPt(t)
+\i 2.25:2.0625
+\r t
+\a mouseAddPt(t)
+\i 2.1875:2.0625
+\r t
+\a hiZoomOutAtMouse()
+\i 1.625:2.25
+\r t
+\a hiZoomOutAtMouse()
+\i 1.625:2.25
+\r t
+\a hiZoomOutAtMouse()
+\i 1.625:2.25
+\r t
+\a hiZoomInAtMouse()
+\i 1.6875:2.1875
+\r t
+\a hiZoomInAtMouse()
+\i 1.6875:2.1875
+\r t
+\a geScroll(nil "w" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "Project_Fig4_CCIA_sim schematic"
+\o Warning: Pin "MINUS" on instance "C0": floating input/output.
+\o INFO (SCH-1172): There were 0 errors and 1 warning found in "ELE727 Project_Fig4_CCIA_sim schematic".
+\# Displaying modal dbox "_schCheckDBox", title "Schematic Check"
+\p > 
+\a hiDBoxOK(_schCheckDBox)
+\r t
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\o INFO (SCH-1181): "ELE727 Project_Fig4_CCIA_sim schematic" saved.
+\r t
+\a hiZoomOutAtMouse()
+\i 0.8125:0.9375
+\r t
+\a geScroll(nil "w" nil)
+\r t
+\a geScroll(nil "e" nil)
+\r t
+\a hiZoomInAtMouse()
+\i 1.625:1
+\r t
+\a hiZoomOutAtMouse()
+\i 0.5625:0.9375
+\r t
+\a geScroll(nil "w" nil)
+\r t
+\a hiCloseWindow(window(12))
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 22 23:13:08 2026
+\o End netlisting Nov 22 23:13:08 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   11
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a _noiseSummaryPrintMenuCB('((noise "noise-noise") (pnoise "pnoise-pnoise") (pnoiseOut1 "pnoise-pnoise") (pnoise_src "pnoise-sources.pnoise") (pnoise_sb "pnoise-sidebands.pnoise") (pnoise\(unmodulated\) "mod1-pnoise") (pnoise_pmjitter) (pnoiseOut1_pmjitter) (pnoiseOut1_sample_pm0) (pnoise_sample_pm0 "pnoiseMpm0-sample.pnoise") (pnoise_sample_pm1 "pnoiseMpm1-sample.pnoise") (pnoiseOut1_sample_pm1) (pnoise_td "pnoise-timedomain.pnoise") (qpnoise "qpnoise-qpnoise") (qpnoiseOut1 "qpnoise-qpnoise") (qpnoise_src "qpnoise-sources.qpnoise") (hbnoiseOut1 "hbnoise-pnoise_hbnoise") (hbnoise_mtOut1 "hbnoise-qpnoise_hbnoise") (hbnoise "hbnoise-pnoise_hbnoise") (hbnoise_src "hbnoise-sources.pnoise_hbnoise") (hbnoise_mt "hbnoise-qpnoise_hbnoise") (hbnoise_mt_am "hbnoise-am.qpnoise_hbnoise") (hbnoise_mt_pm "hbnoise-pm.qpnoise_hbnoise") (hbnoise_mt_lsb "hbnoise-lsb.qpnoise_hbnoise") (hbnoise_mt_src "hbnoise-sources.qpnoise_hbnoise") (hbnoise_pmjitter) (hbnoiseOut1_pmjitter) (hbnoise_td "hbnoise-timedomain.pnoise_hbnoise") (hbnoiseOut1_sample_hm0) (hbnoise_sample_hm0 "hbnoiseMpm0-sample.pnoise_hbnoise") (sp_noise "sp.noise.sp") (pnoise_am "pnoise-am.pnoise") (pnoise_pm "pnoise-pm.pnoise") (pnoise_lsb "pnoise-lsb.pnoise") (hbnoise_am "hbnoise-am.pnoise_hbnoise") (hbnoise_pm "hbnoise-pm.pnoise_hbnoise") (hbnoise_lsb "hbnoise-lsb.pnoise_hbnoise") (pnoiseOut1_am "pnoiseOut1-am.pnoise") (pnoiseOut1_pm "pnoiseOut1-pm.pnoise") (pnoiseOut1_lsb "pnoiseOut1-lsb.pnoise") (hbnoiseOut1_am "hbnoiseOut1-am.pnoise_hbnoise") (hbnoiseOut1_pm "hbnoiseOut1-pm.pnoise_hbnoise") (hbnoiseOut1_lsb "hbnoiseOut1-lsb.pnoise_hbnoise")) 'sevSession4)
+\# Current Window: window(13)
+\p > 
+\a hiFormDone(_uniNoiseSummaryForm)
+\r t
+\r t
+\a hiResizeWindow(window(13) list(0:28 594:616))
+\r t
+\a awviPrintWindowForm1->body->value= '( "Total Input Referred Noise = 1.69908e-07" )
+\r ("Total Input Referred Noise = 1.69908e-07")
+\a awviPrintWindowForm1->banner->value= '( "Device     Param    Noise Contribution    % Of Total" )
+\r ("Device     Param    Noise Contribution    % Of Total")
+\a awviPrintWindowForm1->body->value= '( "/I10/M2    id       3.74306e-09           16.62     " )
+\r ("/I10/M2    id       3.74306e-09           16.62     ")
+\a awviPrintWindowForm1->body->value= '( "Total Input Referred Noise = 1.69908e-07" )
+\r ("Total Input Referred Noise = 1.69908e-07")
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 0)
+\r t
+\a (sevEditSelectedAnas 'sevSession4)
+\p > 
+\a asiSelectAnalysisSource('noise 'inVsrc                  "Select input voltage source ...") asiiAnalysisFieldCB( asiGetSession( 'spectre3 ) )
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 2.375:1.375
+\i 2.375:1.375
+\r t
+\a hiFormDone(_asii_spectre3_analysis_form)
+\r t
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 0)
+\r t
+\a _noiseSummaryPrintMenuCB('((noise "noise-noise") (pnoise "pnoise-pnoise") (pnoiseOut1 "pnoise-pnoise") (pnoise_src "pnoise-sources.pnoise") (pnoise_sb "pnoise-sidebands.pnoise") (pnoise\(unmodulated\) "mod1-pnoise") (pnoise_pmjitter) (pnoiseOut1_pmjitter) (pnoiseOut1_sample_pm0) (pnoise_sample_pm0 "pnoiseMpm0-sample.pnoise") (pnoise_sample_pm1 "pnoiseMpm1-sample.pnoise") (pnoiseOut1_sample_pm1) (pnoise_td "pnoise-timedomain.pnoise") (qpnoise "qpnoise-qpnoise") (qpnoiseOut1 "qpnoise-qpnoise") (qpnoise_src "qpnoise-sources.qpnoise") (hbnoiseOut1 "hbnoise-pnoise_hbnoise") (hbnoise_mtOut1 "hbnoise-qpnoise_hbnoise") (hbnoise "hbnoise-pnoise_hbnoise") (hbnoise_src "hbnoise-sources.pnoise_hbnoise") (hbnoise_mt "hbnoise-qpnoise_hbnoise") (hbnoise_mt_am "hbnoise-am.qpnoise_hbnoise") (hbnoise_mt_pm "hbnoise-pm.qpnoise_hbnoise") (hbnoise_mt_lsb "hbnoise-lsb.qpnoise_hbnoise") (hbnoise_mt_src "hbnoise-sources.qpnoise_hbnoise") (hbnoise_pmjitter) (hbnoiseOut1_pmjitter) (hbnoise_td "hbnoise-timedomain.pnoise_hbnoise") (hbnoiseOut1_sample_hm0) (hbnoise_sample_hm0 "hbnoiseMpm0-sample.pnoise_hbnoise") (sp_noise "sp.noise.sp") (pnoise_am "pnoise-am.pnoise") (pnoise_pm "pnoise-pm.pnoise") (pnoise_lsb "pnoise-lsb.pnoise") (hbnoise_am "hbnoise-am.pnoise_hbnoise") (hbnoise_pm "hbnoise-pm.pnoise_hbnoise") (hbnoise_lsb "hbnoise-lsb.pnoise_hbnoise") (pnoiseOut1_am "pnoiseOut1-am.pnoise") (pnoiseOut1_pm "pnoiseOut1-pm.pnoise") (pnoiseOut1_lsb "pnoiseOut1-lsb.pnoise") (hbnoiseOut1_am "hbnoiseOut1-am.pnoise_hbnoise") (hbnoiseOut1_pm "hbnoiseOut1-pm.pnoise_hbnoise") (hbnoiseOut1_lsb "hbnoiseOut1-lsb.pnoise_hbnoise")) 'sevSession4)
+\p > 
+\a hiiSetCurrentForm('_uniNoiseSummaryForm)
+\r t
+\a hiFormDone(_uniNoiseSummaryForm)
+\r t
+\r t
+\a hiResizeWindow(window(13) list(0:32 594:620))
+\r t
+\a hiSetCurrentWindow(window(13))
+\# Current Window: window(13)
+\r t
+\a awviPrintWindowForm1->body->value= '( "Total Input Referred Noise = 1.69908e-07" )
+\r ("Total Input Referred Noise = 1.69908e-07")
+\a awviPrintWindowForm1->body->value= '( "Total Input Referred Noise = 1.69908e-07" )
+\r ("Total Input Referred Noise = 1.69908e-07")
+\a hiCloseWindow(window(13))
+\# Current Window: window(11)
+\r t
+\a _hiSetCurrentWinNum(11)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\p > 
+\a _asii_spectre3_analysis_form->asiiAnalysisRadioField->value="ac"
+\r "ac"
+\a _asii_spectre3_analysis_form->ac_start->value="0.1"
+\r "0.1"
+\a _asii_spectre3_analysis_form->ac_stop->value="10M"
+\r "10M"
+\a hiFormDone(_asii_spectre3_analysis_form)
+\r t
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 0 1 "false")
+\r t
+\a sevChangeOutsOnSchematic('sevSession4 'plot)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 4.0625:0.375
+\r nil
+\a schSingleSelectPt()
+\i 4.0625:0.4375
+\i 4.0625:0.4375
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:21:29 2026
+\o End netlisting Nov 23 00:21:29 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(14)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(15)
+\# Memory report: using         587 MB, process size 2,942 MB at UTC 2026.11.23 05:21:32.147
+\a hiSetCurrentWindow(window(14))
+\# Current Window: window(14)
+\r t
+\a hiResizeWindow(swindow(7) list(13:24 1013:715))
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 2.8125:1.875
+\r nil
+\a geScroll(nil "w" nil)
+\r t
+\a geScroll(nil "e" nil)
+\r t
+\a hiResizeWindow(swindow(5) list(532:43 1432:733))
+\r t
+\a hiResizeWindow(swindow(7) list(-77:42 923:733))
+\r t
+\a hiResizeWindow(swindow(7) list(12:42 1012:733))
+\r t
+\a hiZoomOutAtMouse()
+\i 1.875:1.875
+\r t
+\a hiSetCurrentWindow(window(14))
+\# Current Window: window(14)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 1.8125:1.8125
+\r nil
+\a geScroll(nil "w" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "e" nil)
+\r t
+\a geScroll(nil "w" nil)
+\r t
+\a hiSetCurrentWindow(window(14))
+\# Current Window: window(14)
+\r t
+\a hiCloseWindow(swindow(7))
+\# Current Window: window(11)
+\r t
+\a _hiSetCurrentWinNum(11)
+\r t
+\a hiCloseWindow(swindow(4))
+\# Displaying modal dbox "sevblockingDialogBox", title "Save State Query"
+\p > modify_plot
+\a hiDBoxCancel(sevblockingDialogBox)
+\r t
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevOpenCalculator()
+\# Current Window: window(16)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 3.6875:0.4375
+\r t
+\a schSingleSelectPt()
+\i 3.6875:0.4375
+\i 3.6875:0.4375
+\r t
+\a hiSetCurrentWindow(window(16))
+\# Current Window: window(16)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 3.8125:0.375
+\r t
+\a schSingleSelectPt()
+\i 3.875:0.375
+\i 3.875:0.375
+\r t
+\a hiSetCurrentWindow(window(16))
+\# Current Window: window(16)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 3.8125:0.4375
+\i 3.8125:0.4375
+\r t
+\a schSingleSelectPt()
+\i 3.8125:0.4375
+\i 3.8125:0.4375
+\r t
+\a hiSetCurrentWindow(window(16))
+\# Current Window: window(16)
+\r t
+\a calSetBuffer("")
+\r t
+\a _vivaStartSelectSignalMode("VF")
+\r (("" ""))
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 3.6875:0.4375
+\r t
+\a schSingleSelectPt()
+\i 3.6875:0.4375
+\i 3.6875:0.4375
+\a calSetBuffer("VF(\"/Vout\")")
+\r t
+\r t
+\a hiSetCurrentWindow(window(16))
+\# Current Window: window(16)
+\r t
+\a calSetBuffer("dB20(VF(\"/Vout\"))")
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevEditSelectedOuts('sevSession4)
+\p > Select nets or terminals for the VF expression...
+\a hiiSetCurrentForm('sevOutputsForm4)
+\r t
+\a (sevSetOutputsFromForm 'sevSession4 'clear)
+\r t
+\a (hiGetCurrentForm)->expression->value = (or (sevCalcBuffer) (hiGetCurrentForm)->expression->value)
+\r dB20(VF("/Vout"))
+\a sevOutputsForm4->name->value="Gain (dB)"
+\r "Gain (dB)"
+\a hiFormDone(sevOutputsForm4)
+\r t
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:25:25 2026
+\o End netlisting Nov 23 00:25:26 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o Loading vqp.cxt 
+\# Current Window: window(17)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(18)
+\o Loading stats.cxt 
+\a hiSetCurrentWindow(window(17))
+\# Current Window: window(17)
+\r t
+\a hiResizeWindow(swindow(8) list(-28:24 972:715))
+\r t
+\a hiResizeWindow(swindow(8) list(2:41 1002:732))
+\r t
+\a hiSetCurrentWindow(window(16))
+\# Current Window: window(16)
+\r t
+\a calSetBuffer("phase(dB20(VF(\"/Vout\")))")
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 3.9375:0.3125
+\i 3.9375:0.3125
+\r t
+\a schSingleSelectPt()
+\i 3.9375:0.375
+\i 3.9375:0.375
+\a calSetBuffer("VF(\"/Vout\")")
+\r t
+\r t
+\a hiSetCurrentWindow(window(16))
+\# Current Window: window(16)
+\r t
+\a calSetBuffer("phase(VF(\"/Vout\"))")
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevEditSelectedOuts('sevSession4)
+\p > Select nets or terminals for the VF expression...
+\a (sevSetOutputsFromForm 'sevSession4 'clear)
+\r t
+\a (hiGetCurrentForm)->expression->value = (or (sevCalcBuffer) (hiGetCurrentForm)->expression->value)
+\r phase(VF("/Vout"))
+\a sevOutputsForm4->name->value="Phase"
+\r "Phase"
+\a hiFormDone(sevOutputsForm4)
+\r t
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 1)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 1 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:30:22 2026
+\o End netlisting Nov 23 00:30:22 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a hiSetCurrentWindow(window(17))
+\# Current Window: window(17)
+\r t
+\a hiCloseWindow(swindow(8))
+\# Current Window: window(16)
+\r t
+\a _hiSetCurrentWinNum(16)
+\r t
+\a hiCloseWindow(window(16))
+\# Current Window: window(11)
+\r t
+\a _adeStartSelectSignalMode("false" "vf")
+\r (("" ""))
+\a _hiSetCurrentWinNum(11)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\p > 
+\a _asii_spectre3_analysis_form->asiiAnalysisRadioField->value="tran"
+\r "tran"
+\a _asii_spectre3_analysis_form->tran_stop->value="200m"
+\r "200m"
+\a _asii_spectre3_analysis_form->tran_errpreset->conservative->value =  t
+\r t
+\a hiFormDone(_asii_spectre3_analysis_form)
+\r t
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "false")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "true")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 2)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 2 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:37:07 2026
+\o End netlisting Nov 23 00:37:07 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(19)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(20)
+\a hiSetCurrentWindow(window(19))
+\# Current Window: window(19)
+\r t
+\a hiResizeWindow(swindow(9) list(-73:24 927:715))
+\r t
+\a hiResizeWindow(swindow(9) list(20:42 1020:733))
+\r t
+\a hiResizeWindow(swindow(9) list(9:42 1009:733))
+\r t
+\a hiCloseWindow(swindow(9))
+\# Current Window: window(11)
+\r t
+\a _hiSetCurrentWinNum(11)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevOpenCalculator()
+\# Current Window: window(21)
+\r t
+\a _vivaStartSelectSignalMode("VT")
+\r (("" ""))
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 3.875:0.4375
+\r t
+\a schSingleSelectPt()
+\i 4.0625:0.375
+\i 4.0625:0.375
+\a calSetBuffer("VT(\"/Vout\")")
+\r t
+\r t
+\a hiSetCurrentWindow(window(21))
+\# Current Window: window(21)
+\r t
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\a hiSetCurrentWindow(window(21))
+\# Current Window: window(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevEditSelectedOuts('sevSession4)
+\p > Select nets or terminals for the VT expression...
+\a hiiSetCurrentForm('sevOutputsForm4)
+\r t
+\a (sevSetOutputsFromForm 'sevSession4 'clear)
+\r t
+\a (hiGetCurrentForm)->expression->value = (or (sevCalcBuffer) (hiGetCurrentForm)->expression->value)
+\r VT("/Vout")
+\a sevOutputsForm4->name->value="FFT"
+\r "FFT"
+\a hiFormDone(sevOutputsForm4)
+\r t
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:48:41 2026
+\o End netlisting Nov 23 00:48:41 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(22)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(23)
+\a hiCloseWindow(swindow(10))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "false")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "true")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:48:52 2026
+\o End netlisting Nov 23 00:48:52 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "false")
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "true")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:49:10 2026
+\o End netlisting Nov 23 00:49:10 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:49:19 2026
+\o End netlisting Nov 23 00:49:19 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(24)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(25)
+\a hiSetCurrentWindow(window(24))
+\# Current Window: window(24)
+\r t
+\a hiCloseWindow(swindow(11))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 0)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 0 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:50:44 2026
+\o End netlisting Nov 23 00:50:44 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a _noiseSummaryPrintMenuCB('((noise "noise-noise") (pnoise "pnoise-pnoise") (pnoiseOut1 "pnoise-pnoise") (pnoise_src "pnoise-sources.pnoise") (pnoise_sb "pnoise-sidebands.pnoise") (pnoise\(unmodulated\) "mod1-pnoise") (pnoise_pmjitter) (pnoiseOut1_pmjitter) (pnoiseOut1_sample_pm0) (pnoise_sample_pm0 "pnoiseMpm0-sample.pnoise") (pnoise_sample_pm1 "pnoiseMpm1-sample.pnoise") (pnoiseOut1_sample_pm1) (pnoise_td "pnoise-timedomain.pnoise") (qpnoise "qpnoise-qpnoise") (qpnoiseOut1 "qpnoise-qpnoise") (qpnoise_src "qpnoise-sources.qpnoise") (hbnoiseOut1 "hbnoise-pnoise_hbnoise") (hbnoise_mtOut1 "hbnoise-qpnoise_hbnoise") (hbnoise "hbnoise-pnoise_hbnoise") (hbnoise_src "hbnoise-sources.pnoise_hbnoise") (hbnoise_mt "hbnoise-qpnoise_hbnoise") (hbnoise_mt_am "hbnoise-am.qpnoise_hbnoise") (hbnoise_mt_pm "hbnoise-pm.qpnoise_hbnoise") (hbnoise_mt_lsb "hbnoise-lsb.qpnoise_hbnoise") (hbnoise_mt_src "hbnoise-sources.qpnoise_hbnoise") (hbnoise_pmjitter) (hbnoiseOut1_pmjitter) (hbnoise_td "hbnoise-timedomain.pnoise_hbnoise") (hbnoiseOut1_sample_hm0) (hbnoise_sample_hm0 "hbnoiseMpm0-sample.pnoise_hbnoise") (sp_noise "sp.noise.sp") (pnoise_am "pnoise-am.pnoise") (pnoise_pm "pnoise-pm.pnoise") (pnoise_lsb "pnoise-lsb.pnoise") (hbnoise_am "hbnoise-am.pnoise_hbnoise") (hbnoise_pm "hbnoise-pm.pnoise_hbnoise") (hbnoise_lsb "hbnoise-lsb.pnoise_hbnoise") (pnoiseOut1_am "pnoiseOut1-am.pnoise") (pnoiseOut1_pm "pnoiseOut1-pm.pnoise") (pnoiseOut1_lsb "pnoiseOut1-lsb.pnoise") (hbnoiseOut1_am "hbnoiseOut1-am.pnoise_hbnoise") (hbnoiseOut1_pm "hbnoiseOut1-pm.pnoise_hbnoise") (hbnoiseOut1_lsb "hbnoiseOut1-lsb.pnoise_hbnoise")) 'sevSession4)
+\# Current Window: window(26)
+\p > Select nets or terminals for the VT expression...
+\a hiiSetCurrentForm('_uniNoiseSummaryForm)
+\r t
+\a hiFormDone(_uniNoiseSummaryForm)
+\r t
+\r t
+\a hiResizeWindow(window(26) list(0:28 594:616))
+\r t
+\a awviPrintWindowForm2->body->value= '( "Total Input Referred Noise = 6.4831e-07" )
+\r ("Total Input Referred Noise = 6.4831e-07")
+\a awviPrintWindowForm2->body->value= '("Total Input Referred Noise = 6.4831e-07" )
+\r ("Total Input Referred Noise = 6.4831e-07")
+\a awviPrintWindowForm2->body->value= '("Total Input Referred Noise = 6.4831e-07" )
+\r ("Total Input Referred Noise = 6.4831e-07")
+\a awviPrintWindowForm2->banner->value= '( "Device     Param    Noise Contribution    % Of Total" )
+\r ("Device     Param    Noise Contribution    % Of Total")
+\a awviPrintWindowForm2->banner->value= '("Device     Param    Noise Contribution    % Of Total" )
+\r ("Device     Param    Noise Contribution    % Of Total")
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\p > Select nets or terminals for the VT expression...
+\a _asii_spectre3_analysis_form->asiiAnalysisRadioField->value="noise"
+\r "noise"
+\a hiFormDone(_asii_spectre3_analysis_form)
+\r t
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "true")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:53:11 2026
+\o End netlisting Nov 23 00:53:11 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(27)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(28)
+\a hiSetCurrentWindow(window(27))
+\# Current Window: window(27)
+\r t
+\a hiCloseWindow(swindow(12))
+\# Current Window: window(26)
+\r t
+\a _hiSetCurrentWinNum(26)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:53:31 2026
+\o End netlisting Nov 23 00:53:32 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(29)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(30)
+\a hiSetCurrentWindow(window(29))
+\# Current Window: window(29)
+\r t
+\a hiResizeWindow(swindow(13) list(0:28 1000:719))
+\r t
+\a hiResizeWindow(swindow(13) list(2:28 1002:719))
+\r t
+\a hiCloseWindow(swindow(13))
+\# Current Window: window(26)
+\r t
+\a _hiSetCurrentWinNum(26)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 0)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 0 1 "false")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 00:59:03 2026
+\o End netlisting Nov 23 00:59:03 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(31)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(32)
+\a hiCloseWindow(swindow(14))
+\# Current Window: window(26)
+\r t
+\a _hiSetCurrentWinNum(26)
+\r t
+\a _hiSetCurrentWinNum(26)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a (sevEditSelectedAnas 'sevSession4)
+\p > 
+\a hiFormCancel(_asii_spectre3_analysis_form)
+\r t
+\r nil
+\a sevTableSelectRows(sevAnaForm4->anaListBox 0)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 0 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:11:14 2026
+\o End netlisting Nov 23 01:11:14 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(33)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(34)
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a hiCloseWindow(swindow(15))
+\r t
+\a _noiseSummaryPrintMenuCB('((noise "noise-noise") (pnoise "pnoise-pnoise") (pnoiseOut1 "pnoise-pnoise") (pnoise_src "pnoise-sources.pnoise") (pnoise_sb "pnoise-sidebands.pnoise") (pnoise\(unmodulated\) "mod1-pnoise") (pnoise_pmjitter) (pnoiseOut1_pmjitter) (pnoiseOut1_sample_pm0) (pnoise_sample_pm0 "pnoiseMpm0-sample.pnoise") (pnoise_sample_pm1 "pnoiseMpm1-sample.pnoise") (pnoiseOut1_sample_pm1) (pnoise_td "pnoise-timedomain.pnoise") (qpnoise "qpnoise-qpnoise") (qpnoiseOut1 "qpnoise-qpnoise") (qpnoise_src "qpnoise-sources.qpnoise") (hbnoiseOut1 "hbnoise-pnoise_hbnoise") (hbnoise_mtOut1 "hbnoise-qpnoise_hbnoise") (hbnoise "hbnoise-pnoise_hbnoise") (hbnoise_src "hbnoise-sources.pnoise_hbnoise") (hbnoise_mt "hbnoise-qpnoise_hbnoise") (hbnoise_mt_am "hbnoise-am.qpnoise_hbnoise") (hbnoise_mt_pm "hbnoise-pm.qpnoise_hbnoise") (hbnoise_mt_lsb "hbnoise-lsb.qpnoise_hbnoise") (hbnoise_mt_src "hbnoise-sources.qpnoise_hbnoise") (hbnoise_pmjitter) (hbnoiseOut1_pmjitter) (hbnoise_td "hbnoise-timedomain.pnoise_hbnoise") (hbnoiseOut1_sample_hm0) (hbnoise_sample_hm0 "hbnoiseMpm0-sample.pnoise_hbnoise") (sp_noise "sp.noise.sp") (pnoise_am "pnoise-am.pnoise") (pnoise_pm "pnoise-pm.pnoise") (pnoise_lsb "pnoise-lsb.pnoise") (hbnoise_am "hbnoise-am.pnoise_hbnoise") (hbnoise_pm "hbnoise-pm.pnoise_hbnoise") (hbnoise_lsb "hbnoise-lsb.pnoise_hbnoise") (pnoiseOut1_am "pnoiseOut1-am.pnoise") (pnoiseOut1_pm "pnoiseOut1-pm.pnoise") (pnoiseOut1_lsb "pnoiseOut1-lsb.pnoise") (hbnoiseOut1_am "hbnoiseOut1-am.pnoise_hbnoise") (hbnoiseOut1_pm "hbnoiseOut1-pm.pnoise_hbnoise") (hbnoiseOut1_lsb "hbnoiseOut1-lsb.pnoise_hbnoise")) 'sevSession4)
+\p > 
+\a hiiSetCurrentForm('_uniNoiseSummaryForm)
+\r t
+\a hiFormDone(_uniNoiseSummaryForm)
+\r t
+\r t
+\a hiResizeWindow(window(26) list(0:32 594:620))
+\r t
+\a hiSetCurrentWindow(window(26))
+\# Current Window: window(26)
+\r t
+\a awviPrintWindowForm2->body->value= '( "Total Input Referred Noise = 6.4831e-07" )
+\r ("Total Input Referred Noise = 6.4831e-07")
+\a awviPrintWindowForm2->body->value= '( "Total Input Referred Noise = 6.4831e-07" )
+\r ("Total Input Referred Noise = 6.4831e-07")
+\a hiCloseWindow(window(26))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevOpenCalculator()
+\r t
+\a hiSetCurrentWindow(window(21))
+\# Current Window: window(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevEditSelectedOuts('sevSession4)
+\p > 
+\a hiiSetCurrentForm('sevOutputsForm4)
+\r t
+\a (sevSetOutputsFromForm 'sevSession4 'clear)
+\r t
+\a (hiGetCurrentForm)->expression->value = (or (sevCalcBuffer) (hiGetCurrentForm)->expression->value)
+\r VT("/Vout")
+\a sevOutputsForm4->name->value="FFT"
+\r "FFT"
+\a hiFormDone(sevOutputsForm4)
+\# Displaying modal dbox "sevSameOutputDbox34", title "Warning"
+\p > 
+\a hiDBoxOK(sevSameOutputDbox34)
+\r t
+\r t
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "true")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:18:33 2026
+\o End netlisting Nov 23 01:18:34 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(35)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(36)
+\a hiCloseWindow(swindow(16))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:18:44 2026
+\o End netlisting Nov 23 01:18:45 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a sevTableSelectRows(sevAnaForm4->anaListBox 0)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 0)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 0 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:18:56 2026
+\o End netlisting Nov 23 01:18:57 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "false")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "true")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:19:04 2026
+\o End netlisting Nov 23 01:19:05 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   2.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(37)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(38)
+\a hiSetCurrentWindow(window(37))
+\# Current Window: window(37)
+\r t
+\a hiResizeWindow(swindow(17) list(7:42 1007:733))
+\r t
+\a hiResizeWindow(swindow(17) list(8:42 1008:733))
+\r t
+\a hiCloseWindow(swindow(17))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "true")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:19:34 2026
+\o End netlisting Nov 23 01:19:34 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(39)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(40)
+\a hiResizeWindow(swindow(18) list(10:42 1010:733))
+\r t
+\a hiSetCurrentWindow(window(39))
+\# Current Window: window(39)
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu39 39)
+\r t
+\a hiCloseWindow(swindow(18))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:20:22 2026
+\o End netlisting Nov 23 01:20:22 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "true")
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(41)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(42)
+\a hiSetCurrentWindow(window(41))
+\# Current Window: window(41)
+\r t
+\a _vvSendSelectedToCalculator(_vivaGetSessionName())
+\r t
+\a vvDisplayCalculator(list())
+\r t
+\a hiSetCurrentWindow(window(21))
+\# Current Window: window(21)
+\r t
+\a hiResizeWindow(window(21) list(665:42 1265:733))
+\r t
+\a hiSetCurrentWindow(window(41))
+\# Current Window: window(41)
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu41 41)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a (sevEditSelectedOuts 'sevSession4)
+\p > 
+\a hiFormDone(sevOutputsForm4)
+\r t
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:21:00 2026
+\o End netlisting Nov 23 01:21:00 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a hiSetCurrentWindow(window(41))
+\# Current Window: window(41)
+\r t
+\a hiCloseWindow(swindow(19))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "false")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "true")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "true")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:21:48 2026
+\o End netlisting Nov 23 01:21:48 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(43)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(44)
+\a hiSetCurrentWindow(window(43))
+\# Current Window: window(43)
+\r t
+\a hiResizeWindow(swindow(20) list(0:42 1000:733))
+\r t
+\a hiCloseWindow(swindow(20))
+\# Current Window: window(21)
+\r t
+\a _hiSetCurrentWinNum(21)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:22:41 2026
+\o End netlisting Nov 23 01:22:41 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(45)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(46)
+\a hiCloseWindow(window(21))
+\r t
+\a hiResizeWindow(swindow(21) list(24:42 1024:733))
+\r t
+\a hiResizeWindow(swindow(21) list(7:42 1007:733))
+\r t
+\a hiSetCurrentWindow(window(45))
+\# Current Window: window(45)
+\r t
+\a hiCloseWindow(swindow(21))
+\# Current Window: window(11)
+\r t
+\a _hiSetCurrentWinNum(11)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "false")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "true")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "false")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a (sevEditSelectedOuts 'sevSession4)
+\p > 
+\a hiFormDone(sevOutputsForm4)
+\r t
+\r t
+\a sevOpenCalculator()
+\# Current Window: window(47)
+\r t
+\a _vivaStartSelectSignalMode("VT")
+\r (("" ""))
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:25:08 2026
+\o End netlisting Nov 23 01:25:08 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\a sevOpenCalculator()
+\r t
+\a hiSetCurrentWindow(window(47))
+\# Current Window: window(47)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevEditSelectedOuts('sevSession4)
+\p > Select nets or terminals for the VT expression...
+\a (sevSetOutputsFromForm 'sevSession4 'clear)
+\r t
+\a (hiGetCurrentForm)->expression->value = (or (sevCalcBuffer) (hiGetCurrentForm)->expression->value)
+\r dB20(VT("/Vout"))
+\a sevOutputsForm4->name->value="FFT"
+\r "FFT"
+\a hiFormDone(sevOutputsForm4)
+\# Displaying modal dbox "sevSameOutputDbox34", title "Warning"
+\p > Select nets or terminals for the VT expression...
+\a hiDBoxOK(sevSameOutputDbox34)
+\r t
+\r t
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "false")
+\r t
+\a (sevDeleteSelectedOuts 'sevSession4)
+\o WARNING (ADE-1199): Named expression 'FFT' has been deleted, or its evaluation type has been modified. Therefore,re-evaluation results for this expression or any expression dependent on this can result in evaluation errors.
+\r t
+\a sevEditSelectedOuts('sevSession4)
+\p > Select nets or terminals for the VT expression...
+\a (sevSetOutputsFromForm 'sevSession4 'clear)
+\r t
+\a (hiGetCurrentForm)->expression->value = (or (sevCalcBuffer) (hiGetCurrentForm)->expression->value)
+\r dB20(VT("/Vout"))
+\a sevOutputsForm4->name->value="FFT"
+\r "FFT"
+\a hiFormDone(sevOutputsForm4)
+\r t
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:26:52 2026
+\o End netlisting Nov 23 01:26:52 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\e *Error* dB20: can't handle dB20(nil)
+\e 
+\e 
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:27:03 2026
+\o End netlisting Nov 23 01:27:03 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(48)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(49)
+\a hiCloseWindow(swindow(22))
+\# Current Window: window(47)
+\r t
+\a _hiSetCurrentWinNum(47)
+\r t
+\a _hiSetCurrentWinNum(47)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "false")
+\r t
+\a _axlSevEditTestAnalysis('sevSession4)
+\p > Select nets or terminals for the VT expression...
+\a _asii_spectre3_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre3_analysis_form->dc_saveOppoint->value= t
+\r t
+\a hiFormDone(_asii_spectre3_analysis_form)
+\r t
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:27:24 2026
+\o End netlisting Nov 23 01:27:24 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\e *Error* dB20: can't handle dB20(nil)
+\e 
+\e 
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "true")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 3)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 3 1 "false")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:27:34 2026
+\o End netlisting Nov 23 01:27:34 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\e *Error* dB20: can't handle dB20(nil)
+\e 
+\e 
+\a hiSetCurrentWindow(window(47))
+\# Current Window: window(47)
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a hiCloseWindow(window(47))
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -6.1875:2.75
+\r nil
+\a hiZoomInAtMouse()
+\i 1.0625:-0.1875
+\r t
+\a hiZoomInAtMouse()
+\i 1.0625:-0.1875
+\r t
+\a schSingleSelectPt()
+\i -1.875:-0.25
+\r t
+\a _oiSelectItem(dwindow('oiAssistant2) "6" 1)
+\r t
+\a _oiSetItem(dwindow('oiAssistant2) "6" 1 "10 V")
+\r t
+\a _oiSetItem(dwindow('oiAssistant2) "6" 1 "10 V")
+\r t
+\a _oiSelectItem(dwindow('oiAssistant2) "5" 1)
+\r t
+\a _oiSetItem(dwindow('oiAssistant2) "5" 1 "10m  V")
+\r t
+\a _oiSetItem(dwindow('oiAssistant2) "5" 1 "10m  V")
+\r t
+\a _oiSelectItem(dwindow('oiAssistant2) "6" 1)
+\r t
+\a _oiSetItem(dwindow('oiAssistant2) "6" 1 "10m V")
+\r t
+\a _oiSetItem(dwindow('oiAssistant2) "6" 1 "10m V")
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 1)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 1 1 "false")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 0)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 0 2 "true")
+\r t
+\a sevTableSelectRows(sevOutForm4->outListBox 3)
+\r t
+\a sevSetTableItem(sevOutForm4->outListBox 3 2 "false")
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox 2)
+\r t
+\a sevSetTableItem(sevAnaForm4->anaListBox 2 1 "true")
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:33:14 2026
+\o ERROR (OSSHNL-109): The cellview 'ELE727/Project_Fig4_CCIA_sim/schematic' has been modified since the last extraction. Validate
+\o that the schematic is correct and run Check and Save to correct this error.
+\o 
+\o End netlisting Nov 23 01:33:14 2026
+\o ERROR (OSSHNL-514): Netlist generation failed because of the errors reported above. The netlist might not have been generated at all, or the generated netlist could be corrupt. Fix the reported errors and regenerate the netlist.
+\o       ...unsuccessful.
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:33:22 2026
+\o ERROR (OSSHNL-109): The cellview 'ELE727/Project_Fig4_CCIA_sim/schematic' has been modified since the last extraction. Validate
+\o that the schematic is correct and run Check and Save to correct this error.
+\o 
+\o End netlisting Nov 23 01:33:22 2026
+\o ERROR (OSSHNL-514): Netlist generation failed because of the errors reported above. The netlist might not have been generated at all, or the generated netlist could be corrupt. Fix the reported errors and regenerate the netlist.
+\o       ...unsuccessful.
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1.8125:0.5625
+\r nil
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevTableSelectRows(sevAnaForm4->anaListBox nil)
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:33:29 2026
+\o ERROR (OSSHNL-109): The cellview 'ELE727/Project_Fig4_CCIA_sim/schematic' has been modified since the last extraction. Validate
+\o that the schematic is correct and run Check and Save to correct this error.
+\o 
+\o End netlisting Nov 23 01:33:29 2026
+\o ERROR (OSSHNL-514): Netlist generation failed because of the errors reported above. The netlist might not have been generated at all, or the generated netlist could be corrupt. Fix the reported errors and regenerate the netlist.
+\o       ...unsuccessful.
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -1.8125:0.8125
+\r nil
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "Project_Fig4_CCIA_sim schematic"
+\o Warning: Pin "MINUS" on instance "C0": floating input/output.
+\o INFO (SCH-1172): There were 0 errors and 1 warning found in "ELE727 Project_Fig4_CCIA_sim schematic".
+\# Displaying modal dbox "_schCheckDBox", title "Schematic Check"
+\p > 
+\a hiDBoxOK(_schCheckDBox)
+\r t
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\o INFO (SCH-1181): "ELE727 Project_Fig4_CCIA_sim schematic" saved.
+\r t
+\a hiSetCurrentWindow(window(10))
+\# Current Window: window(10)
+\r t
+\a sevNetlistAndRun('sevSession4)
+\o Delete psf data in /home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf.
+\o generate netlist...
+\o Begin Incremental Netlisting Nov 23 01:33:35 2026
+\o End netlisting Nov 23 01:33:36 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   11
+\o 
+\o 	Elapsed time:          1.0s (11.00/s)
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\r t
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\# Current Window: window(50)
+\a rdbLoadResults("sevSession4" "/home/student1/s29abbas/simulation/Project_Fig4_CCIA_sim/spectre/schematic/psf")
+\r t
+\# Current Window: window(51)
+\a hiSetCurrentWindow(window(50))
+\# Current Window: window(50)
+\r t
+\a hiResizeWindow(swindow(23) list(20:29 1020:720))
+\r t
+\a hiResizeWindow(swindow(23) list(0:34 1000:725))
+\r t
+\a hiResizeWindow(swindow(23) list(0:42 1000:733))
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i 0:0.8125
+\r nil
+\a hiZoomOutAtMouse()
+\i 0:0.8125
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "e" nil)
+\r t
+\a hiZoomOutAtMouse()
+\i 2.125:2.3125
+\r t
+\a geScroll(nil "w" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a hiSetCurrentWindow(window(50))
+\# Current Window: window(50)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9) Window cellview: ELE727:Project_Fig4_CCIA_sim:schematic  Application: analogArtist-Schematic
+\r t
+\a schSingleSelectPt()
+\i -2.8125:0.5625
+\r nil
+\a schSingleSelectPt()
+\i -1.9375:-0.25
+\r t
+\a _oiSelectItem(dwindow('oiAssistant2) "18" 1)
+\r t
+\a _oiSelectItem(dwindow('oiAssistant2) "15" 1)
+\r t
+\a hiZoomInAtMouse()
+\i 0.3125:0.875
+\r t
+\a geScroll(nil "e" nil)
+\r t
+\a schSingleSelectPt()
+\i -1.875:-0.3125
+\r t
+\a hiSetCurrentWindow(window(50))
+\# Current Window: window(50)
+\r t
+\a hiCloseWindow(swindow(23))
+\# Current Window: window(11)
+\r t
+\a _hiSetCurrentWinNum(11)
+\r t
+\o Signal SIGTERM received on Monday 23 November 2026 at 03:00:01 AM (EST)
+\o The signal was sent by process id 1 which corresponds to the command: /usr/lib/systemd/systemd --switched-root --system --deserialize 18
+\o <<< C Stack Trace (begin) >>>
+\o libvirtuos_sh.so:voSigExitHandler.part.8+132()
+\o libpthread.so.0:__restore_rt+0()
+\o libvirtuos_sh.so:voSigExitHandler+0()
+\o libpthread.so.0:__restore_rt+0()
+\o libc.so.6:__poll+81()
+\o libxcb.so.1:libhedElaborator_sh.so/PLT+9042963()
+\o libxcb.so.1:xcb_wait_for_event+74()
+\o libcdsQt5XcbQpa.so.5:+132596188()
+\o libcdsQt5Core.so.5:libhedElaborator_sh.so/PLT+40192638()
+\o libpthread.so.0:start_thread+234()
+\o libc.so.6:clone+67()
+\o <<< C Stack Trace (end) >>>
+\o Signal SIGHUP received on Monday 23 November 2026 at 03:00:01 AM (EST)
+\o The signal was sent by process id 1 which corresponds to the command: /usr/lib/systemd/systemd --switched-root --system --deserialize 18
+\o <<< C Stack Trace (begin) >>>
+\o libvirtuos_sh.so:voSigExitHandler.part.8+132()
+\o libpthread.so.0:__restore_rt+0()
+\o libc.so.6:__poll+81()
+\o libxcb.so.1:libhedElaborator_sh.so/PLT+9042963()
+\o libxcb.so.1:xcb_wait_for_event+74()
+\o libcdsQt5XcbQpa.so.5:+132596188()
+\o libcdsQt5Core.so.5:libhedElaborator_sh.so/PLT+40192638()
+\o libpthread.so.0:start_thread+234()
+\o libc.so.6:clone+67()
+\o <<< C Stack Trace (end) >>>
+\o <<< Stack Trace >>>
+\o 	_insideilparser = t
+\o <<< SKILL Stack Trace (end) >>>
+\o 
+\o Running command: /usr/bin/top -b -n 1 -c
+\o top - 03:00:05 up 23:56,  0 users,  load average: 0.08, 0.03, 0.01
+\o 
+\o Running command: /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/bin/cdsPstack 136813
+\o 
+\o Memory usage on exit: 755 MB, process size: 3107 MB
+\w Qt Warning: The X11 connection broke (error 1). Did the X11 server die?
+\e IO Error 11 (Resource temporarily unavailable) on Display ":1" at UTC 2026.11.23 08:00:06.300
+\e Aborting due to fatal X IO error.
+\w *WARNING* Process was terminated with SIGABRT signal
+\o Local time (crash) Monday 23 November 2026, 03:00:06 AM
+\o Connection to the X server severed on Monday 23 November 2026 at 03:00:06 AM (EST)
+\o <<< C Stack Trace (begin) >>>
+\o libvirtuos_sh.so:voSigExitX11Handler+76()
+\o virtuoso:gliXIOErrorHandler+809()
+\o virtuoso:_hiEmulateXIOError+27()
+\o virtuoso:_ZL14hiqtMsgHandler9QtMsgTypeRK18QMessageLogContextRK7QString+1399()
+\o libcdsQt5Core.so.5:libhedElaborator_sh.so/PLT+40091907()
+\o libcdsQt5Core.so.5:_ZNK14QMessageLogger7warningEPKcz+153()
+\o libcdsQt5XcbQpa.so.5:_ZN14QXcbConnection16processXcbEventsEv+1507()
+\o libcdsQt5Core.so.5:_ZN7QObject5eventEP6QEvent+193()
+\o libcdsQt5Widgets.so.5:_ZN19QApplicationPrivate13notify_helperEP7QObjectP6QEvent+156()
+\o libcdsQt5Widgets.so.5:_ZN12QApplication6notifyEP7QObjectP6QEvent+554()
+\o libcdsQt5Core.so.5:_ZN16QCoreApplication15notifyInternal2EP7QObjectP6QEvent+264()
+\o libcdsQt5Core.so.5:_ZN23QCoreApplicationPrivate16sendPostedEventsEP7QObjectiP11QThreadData+733()
+\o libcdsQt5Core.so.5:libhedElaborator_sh.so/PLT+42498055()
+\o libglib-2.0.so.0:g_main_context_dispatch+349()
+\o 0x7f827aab4ea8
+\o libglib-2.0.so.0:g_main_context_iteration+48()
+\o libcdsQt5Core.so.5:_ZN20QEventDispatcherGlib13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+95()
+\o virtuoso:hiiFillCIWInPortCB+1661()
+\o libil_sh.so:iliBGetc+68()
+\o libil_sh.so:ilGetCharPort+111()
+\o libil_sh.so:_Z12ilFillBufferPcPmiPv+265()
+\o libil_sh.so:_Z7ilyylexP9ILYYSTYPEP9ILYYLTYPEPv+23906()
+\o libil_sh.so:_Z9ilyyparsePvP18iltLocalParserData+2549()
+\o libil_sh.so:ilParserReent+49()
+\o libil_sh.so:ilReadport+537()
+\o libil_sh.so:iliTopLevel+336()
+\o virtuoso:hiMainLoop+1119()
+\o virtuoso:_ZN3rde15startHiMainLoopEv+6299()
+\o virtuoso:Tcl_MainEx+1459()
+\o virtuoso:_ZN17TclCommandAdaptor8mainLoopEiPPcPKcRKSt6vectorI9ctuStringSaIS5_EEPFvvE+529()
+\o virtuoso:_Z11finaleEntryiPPcPKcbP16finaleAppHarness+5813()
+\o virtuoso:_Z12rdeStartMainiPPc+43()
+\o virtuoso:main+879()
+\o libc.so.6:__libc_start_main+229()
+\o virtuoso:_start+41()
+\o <<< C Stack Trace (end) >>>
+\o <<< Stack Trace >>>
+\o 	_insideilparser = t
+\o <<< SKILL Stack Trace (end) >>>
+\o 
+\o Running command: /usr/bin/top -b -n 1 -c
+\o top - 03:00:06 up 23:56,  0 users,  load average: 0.08, 0.03, 0.01
+\o 
+\o Running command: /CMC/tools/cadence/IC06.18.270_lnx86/tools.lnx86/bin/cdsPstack 136813
+\o 
+\o Memory usage on exit: 755 MB, process size: 3107 MB
+\o 
+\o Virtuoso exited unexpectedly on receiving error signal (6).
+\o INFO (ADE-1020): Current ADE state has been saved for future recovery purpose at :
+\o /home/student1/s29abbas/simulation/.ADE_Panic_State/ADE_Panic_State_info
+\o 
+\o If ADE is opened from Virtuoso using the same cellview, a dialog box appears to recover the previous ADE state.
